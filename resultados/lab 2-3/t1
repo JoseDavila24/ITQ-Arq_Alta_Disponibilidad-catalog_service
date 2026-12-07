@@ -1,0 +1,374 @@
+chema@fedora:~$ ls
+Desktop  Documents  Downloads  Dropbox  Music  Pictures  Projects  Public  Templates  Videos
+chema@fedora:~$ ls
+Desktop  Documents  Downloads  Dropbox  Music  Pictures  Projects  Public  Templates  Videos
+chema@fedora:~$ cd ~/Documents/inventory-service
+kubectl get deployment inventory-service
+NAME                READY   UP-TO-DATE   AVAILABLE   AGE
+inventory-service   2/2     2            2           17m
+chema@fedora:~/Documents/inventory-service$ cat << 'EOF' > k8s/config-secrets.yaml
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: inventory-config
+  labels:
+    app: inventory-service
+data:
+  APP_ENVIRONMENT: "production-k8s"
+  INVENTORY_DB_HOST: "db.acme.local"
+  LOG_LEVEL: "INFO"
+---
+apiVersion: v1
+kind: Secret
+metadata:
+  name: inventory-secrets
+  labels:
+    app: inventory-service
+type: Opaque
+stringData:
+  DB_PASSWORD: "ProdSecure2026!"
+  API_KEY_EXTERNAL: "sk_live_abc123def456"
+EOF
+
+kubectl apply -f k8s/config-secrets.yaml
+kubectl get configmap inventory-config
+kubectl get secret inventory-secrets
+configmap/inventory-config created
+secret/inventory-secrets created
+NAME               DATA   AGE
+inventory-config   3      0s
+NAME                TYPE     DATA   AGE
+inventory-secrets   Opaque   2      0s
+chema@fedora:~/Documents/inventory-service$ 
+chema@fedora:~/Documents/inventory-service$ cat << 'EOF' > k8s/deployment-service.yaml
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: inventory-service
+  labels:
+    app: inventory-service
+    version: v1.0.0
+spec:
+  replicas: 2
+  strategy:
+    type: RollingUpdate
+    rollingUpdate:
+      maxSurge: 1
+      maxUnavailable: 0
+  selector:
+    matchLabels:
+      app: inventory-service
+  template:
+    metadata:
+      labels:
+        app: inventory-service
+        version: v1.0.0
+    spec:
+      containers:
+      - name: inventory-service
+        image: 22140248/inventory-service:1.0.0
+        imagePullPolicy: Always
+        ports:
+        - containerPort: 8080
+          name: http
+        env:
+        - name: APP_ENVIRONMENT
+          valueFrom:
+            configMapKeyRef:
+              name: inventory-config
+              key: APP_ENVIRONMENT
+        - name: INVENTORY_DB_HOST
+          valueFrom:
+            configMapKeyRef:
+              name: inventory-config
+              key: INVENTORY_DB_HOST
+        - name: LOG_LEVEL
+          valueFrom:
+            configMapKeyRef:
+              name: inventory-config
+              key: LOG_LEVEL
+        - name: DB_PASSWORD
+          valueFrom:
+            secretKeyRef:
+              name: inventory-secrets
+              key: DB_PASSWORD
+        resources:
+          requests:
+            cpu: "100m"
+            memory: "256Mi"
+          limits:
+            cpu: "500m"
+            memory: "512Mi"
+        startupProbe:
+          httpGet:
+            path: /health/started
+            port: 8080
+          initialDelaySeconds: 5
+          periodSeconds: 3
+          timeoutSeconds: 2
+          failureThreshold: 20
+        readinessProbe:
+          httpGet:
+            path: /health/ready
+            port: 8080
+          initialDelaySeconds: 5
+          periodSeconds: 5
+          timeoutSeconds: 2
+          failureThreshold: 2
+        livenessProbe:
+          httpGet:
+            path: /health/live
+            port: 8080
+          initialDelaySeconds: 10
+          periodSeconds: 10
+          timeoutSeconds: 2
+          failureThreshold: 3
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: inventory-service
+  labels:
+    app: inventory-service
+spec:
+  type: ClusterIP
+  selector:
+    app: inventory-service
+  ports:
+  - port: 80
+    targetPort: 8080
+    protocol: TCP
+    name: http
+EOF
+
+kubectl apply -f k8s/deployment-service.yaml
+kubectl rollout status deployment/inventory-service
+
+# Verificar las variables inyectadas dentro del nuevo Pod
+POD_NAME=$(kubectl get pods -l app=inventory-service -o jsonpath='{.items[0].metadata.name}')
+kubectl exec $POD_NAME -- env | grep -E "APP_|LOG_|DB_"
+deployment.apps/inventory-service configured
+service/inventory-service unchanged
+Waiting for deployment "inventory-service" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "inventory-service" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "inventory-service" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "inventory-service" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "inventory-service" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "inventory-service" rollout to finish: 1 old replicas are pending termination...
+deployment "inventory-service" successfully rolled out
+JAVA_APP_JAR=/deployments/quarkus-run.jar
+CATALOG_SERVICE_PORT_8080_TCP_PROTO=tcp
+CATALOG_SERVICE_SERVICE_PORT_HTTP=8080
+CATALOG_SERVICE_PORT_8080_TCP=tcp://10.96.27.169:8080
+CATALOG_SERVICE_SERVICE_HOST=10.96.27.169
+CATALOG_SERVICE_SERVICE_PORT=8080
+CATALOG_SERVICE_PORT=tcp://10.96.27.169:8080
+CATALOG_SERVICE_PORT_8080_TCP_ADDR=10.96.27.169
+CATALOG_SERVICE_PORT_8080_TCP_PORT=8080
+chema@fedora:~/Documents/inventory-service$ # 1. Instalar el componente oficial
+kubectl apply -f https://github.com/kubernetes-sigs/metrics-server/releases/latest/download/components.yaml
+
+# 2. Parchear para permitir certificados TLS locales de Kind
+kubectl patch deployment metrics-server -n kube-system --type='json' \
+  -p='[{"op": "add", "path": "/spec/template/spec/containers/0/args/-", "value": "--kubelet-insecure-tls"}]'
+
+# 3. Esperar a que esté listo (tarda ~30-45 segundos en recolectar la primera métrica)
+kubectl rollout status deployment/metrics-server -n kube-system
+sleep 30
+kubectl top pods
+serviceaccount/metrics-server created
+clusterrole.rbac.authorization.k8s.io/system:aggregated-metrics-reader created
+clusterrole.rbac.authorization.k8s.io/system:metrics-server created
+rolebinding.rbac.authorization.k8s.io/metrics-server-auth-reader created
+clusterrolebinding.rbac.authorization.k8s.io/metrics-server:system:auth-delegator created
+clusterrolebinding.rbac.authorization.k8s.io/system:metrics-server created
+service/metrics-server created
+deployment.apps/metrics-server created
+apiservice.apiregistration.k8s.io/v1beta1.metrics.k8s.io created
+deployment.apps/metrics-server patched
+Waiting for deployment "metrics-server" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "metrics-server" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "metrics-server" rollout to finish: 1 old replicas are pending termination...
+deployment "metrics-server" successfully rolled out
+NAME                                 CPU(cores)   MEMORY(bytes)   
+catalog-service-6bb88c8d76-8l2pz     4m           113Mi           
+inventory-service-6644f8b98f-hqv2s   8m           75Mi            
+inventory-service-6644f8b98f-zrmst   7m           75Mi            
+chema@fedora:~/Documents/inventory-service$ cat << 'EOF' > k8s/hpa.yaml
+apiVersion: autoscaling/v2
+kind: HorizontalPodAutoscaler
+metadata:
+  name: inventory-hpa
+spec:
+  scaleTargetRef:
+    apiVersion: apps/v1
+    kind: Deployment
+    name: inventory-service
+  minReplicas: 2
+  maxReplicas: 6
+  metrics:
+  - type: Resource
+    resource:
+      name: cpu
+      target:
+        type: Utilization
+        averageUtilization: 50
+EOF
+
+kubectl apply -f k8s/hpa.yaml
+kubectl get hpa inventory-hpa
+horizontalpodautoscaler.autoscaling/inventory-hpa created
+NAME            REFERENCE                      TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+inventory-hpa   Deployment/inventory-service   cpu: 7%/50%   2         6         2          1s
+chema@fedora:~/Documents/inventory-service$ 
+chema@fedora:~/Documents/inventory-service$ cat << 'EOF' > k8s/load-generator.yaml
+apiVersion: v1
+kind: Pod
+metadata:
+  name: inventory-load-gen
+  labels:
+    app: inventory-load-gen
+spec:
+  restartPolicy: Never
+  activeDeadlineSeconds: 240
+  containers:
+  - name: load-generator
+    image: busybox:1.37
+    env:
+    - name: CONCURRENCY
+      value: "20"
+    - name: DURATION_SECONDS
+      value: "180"
+    resources:
+      requests:
+        cpu: "100m"
+        memory: "32Mi"
+      limits:
+        cpu: "1000m"
+        memory: "64Mi"
+    command: ["sh", "-c"]
+    args:
+    - |
+      URL=http://inventory-service/v1/inventory
+      echo "Verificando el endpoint antes de generar carga..."
+      wget -S -T 5 -O - "$URL" || {
+        echo "ERROR: no se pudo consultar el endpoint; no se inicia la carga." >&2
+        exit 1
+      }
+      echo
+      echo "Iniciando $CONCURRENCY procesos durante $DURATION_SECONDS segundos."
+      END=$(($(date +%s) + DURATION_SECONDS))
+      PIDS=""
+      for i in $(seq 1 "$CONCURRENCY"); do
+        (
+          COUNT=0
+          while [ "$(date +%s)" -lt "$END" ]; do
+            wget -q -T 5 -O /dev/null "$URL" || {
+              echo "ERROR: fallo HTTP o de conexion en proceso $i." >&2
+              exit 1
+            }
+            COUNT=$((COUNT + 1))
+          done
+          echo "Proceso $i: $COUNT peticiones completadas."
+        ) &
+        PIDS="$PIDS $!"
+      done
+      STATUS=0
+      for PID in $PIDS; do
+        wait "$PID" || STATUS=1
+      done
+      if [ "$STATUS" -ne 0 ]; then
+        echo "ERROR: la prueba termino con peticiones fallidas." >&2
+        exit 1
+      fi
+      echo "Carga finalizada sin errores detectados."
+EOF
+chema@fedora:~/Documents/inventory-service$ kubectl get hpa inventory-hpa --watch
+NAME            REFERENCE                      TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+inventory-hpa   Deployment/inventory-service   cpu: 7%/50%   2         6         2          20s
+inventory-hpa   Deployment/inventory-service   cpu: 6%/50%   2         6         2          31s
+inventory-hpa   Deployment/inventory-service   cpu: 116%/50%   2         6         2          46s
+inventory-hpa   Deployment/inventory-service   cpu: 247%/50%   2         6         4          61s
+inventory-hpa   Deployment/inventory-service   cpu: 276%/50%   2         6         6          76s
+inventory-hpa   Deployment/inventory-service   cpu: 223%/50%   2         6         6          91s
+inventory-hpa   Deployment/inventory-service   cpu: 135%/50%   2         6         6          106s
+inventory-hpa   Deployment/inventory-service   cpu: 121%/50%   2         6         6          2m1s
+inventory-hpa   Deployment/inventory-service   cpu: 97%/50%    2         6         6          2m16s
+inventory-hpa   Deployment/inventory-service   cpu: 64%/50%    2         6         6          2m46s
+inventory-hpa   Deployment/inventory-service   cpu: 60%/50%    2         6         6          3m1s
+inventory-hpa   Deployment/inventory-service   cpu: 63%/50%    2         6         6          3m16s
+inventory-hpa   Deployment/inventory-service   cpu: 66%/50%    2         6         6          3m31s
+inventory-hpa   Deployment/inventory-service   cpu: 38%/50%    2         6         6          3m46s
+inventory-hpa   Deployment/inventory-service   cpu: 11%/50%    2         6         6          4m1s
+inventory-hpa   Deployment/inventory-service   cpu: 3%/50%     2         6         6          4m16s
+inventory-hpa   Deployment/inventory-service   cpu: 2%/50%     2         6         6          4m31s
+inventory-hpa   Deployment/inventory-service   cpu: 3%/50%     2         6         6          5m16s
+^Cchema@fedora:~/Documents/inventory-service$ kubectl get configmap,secret
+NAME                         DATA   AGE
+configmap/inventory-config   3      7m39s
+configmap/kube-root-ca.crt   1      53m
+
+NAME                       TYPE     DATA   AGE
+secret/inventory-secrets   Opaque   2      7m39s
+chema@fedora:~/Documents/inventory-service$ kubectl exec $(kubectl get pods -l app=inventory-service -o jsonpath='{.items[0].metadata.name}') -- env | grep -E "APP_|LOG_|DB_"
+JAVA_APP_JAR=/deployments/quarkus-run.jar
+APP_ENVIRONMENT=production-k8s
+INVENTORY_DB_HOST=db.acme.local
+LOG_LEVEL=INFO
+DB_PASSWORD=ProdSecure2026!
+CATALOG_SERVICE_SERVICE_PORT=8080
+CATALOG_SERVICE_PORT_8080_TCP_PROTO=tcp
+CATALOG_SERVICE_PORT=tcp://10.96.27.169:8080
+CATALOG_SERVICE_PORT_8080_TCP_PORT=8080
+CATALOG_SERVICE_SERVICE_PORT_HTTP=8080
+CATALOG_SERVICE_PORT_8080_TCP=tcp://10.96.27.169:8080
+CATALOG_SERVICE_PORT_8080_TCP_ADDR=10.96.27.169
+CATALOG_SERVICE_SERVICE_HOST=10.96.27.169
+chema@fedora:~/Documents/inventory-service$ kubectl top pods
+NAME                                 CPU(cores)   MEMORY(bytes)   
+catalog-service-6bb88c8d76-8l2pz     3m           114Mi           
+inventory-service-6644f8b98f-hqv2s   3m           121Mi           
+inventory-service-6644f8b98f-kws7m   3m           114Mi           
+inventory-service-6644f8b98f-llj5x   2m           113Mi           
+inventory-service-6644f8b98f-ntrfg   2m           110Mi           
+inventory-service-6644f8b98f-xkcxz   4m           110Mi           
+inventory-service-6644f8b98f-zrmst   2m           103Mi           
+chema@fedora:~/Documents/inventory-service$ kubectl get hpa inventory-hpa
+kubectl get pods -l app=inventory-service
+kubectl describe hpa inventory-hpa
+NAME            REFERENCE                      TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+inventory-hpa   Deployment/inventory-service   cpu: 2%/50%   2         6         6          6m1s
+NAME                                 READY   STATUS    RESTARTS   AGE
+inventory-service-6644f8b98f-hqv2s   1/1     Running   0          7m32s
+inventory-service-6644f8b98f-kws7m   1/1     Running   0          5m15s
+inventory-service-6644f8b98f-llj5x   1/1     Running   0          5m
+inventory-service-6644f8b98f-ntrfg   1/1     Running   0          5m15s
+inventory-service-6644f8b98f-xkcxz   1/1     Running   0          5m
+inventory-service-6644f8b98f-zrmst   1/1     Running   0          7m43s
+Name:                                                  inventory-hpa
+Namespace:                                             default
+Labels:                                                <none>
+Annotations:                                           <none>
+CreationTimestamp:                                     Mon, 07 Dec 2026 07:08:14 -0600
+Reference:                                             Deployment/inventory-service
+Metrics:                                               ( current / target )
+  resource cpu on pods  (as a percentage of request):  2% (2m) / 50%
+Min replicas:                                          2
+Max replicas:                                          6
+Deployment pods:                                       6 current / 6 desired
+Conditions:
+  Type            Status  Reason               Message
+  ----            ------  ------               -------
+  AbleToScale     True    ScaleDownStabilized  recent recommendations were higher than current one, applying the highest recent recommendation
+  ScalingActive   True    ValidMetricFound     the HPA was able to successfully calculate a replica count from cpu resource utilization (percentage of request)
+  ScalingLimited  True    TooManyReplicas      the desired replica count is more than the maximum replica count
+  ScaledToZero    False   NotScaledToZero      the HPA controller did not scale the workload to zero
+Events:
+  Type    Reason             Age    From                       Message
+  ----    ------             ----   ----                       -------
+  Normal  SuccessfulRescale  5m15s  horizontal-pod-autoscaler  New size: 4; reason: cpu resource utilization (percentage of request) above target
+  Normal  SuccessfulRescale  5m     horizontal-pod-autoscaler  New size: 6; reason: cpu resource utilization (percentage of request) above target
+chema@fedora:~/Documents/inventory-service$ kubectl get hpa inventory-hpa
+NAME            REFERENCE                      TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+inventory-hpa   Deployment/inventory-service   cpu: 3%/50%   2         6         6          6m6s
+chema@fedora:~/Documents/inventory-service$ 

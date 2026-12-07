@@ -1,0 +1,898 @@
+Downloading from central: https://repo.maven.apache.org/maven2/io/netty/netty-codec-classes-quic/4.2.20.Final/netty-codec-classes-quic-4.2.20.Final.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/io/netty/netty-transport-native-unix-common/4.2.20.Final/netty-transport-native-unix-common-4.2.20.Final.jar (47 kB at 61 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/netty/netty-codec-http3/4.2.20.Final/netty-codec-http3-4.2.20.Final.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/io/netty/netty-codec-socks/4.2.20.Final/netty-codec-socks-4.2.20.Final.jar (133 kB at 169 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/netty/netty-resolver/4.2.20.Final/netty-resolver-4.2.20.Final.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/io/netty/netty-codec-classes-quic/4.2.20.Final/netty-codec-classes-quic-4.2.20.Final.jar (269 kB at 336 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/netty/netty-resolver-dns/4.2.20.Final/netty-resolver-dns-4.2.20.Final.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/io/netty/netty-codec-http3/4.2.20.Final/netty-codec-http3-4.2.20.Final.jar (232 kB at 287 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/netty/netty-codec-dns/4.2.20.Final/netty-codec-dns-4.2.20.Final.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/io/netty/netty-codec-http2/4.2.20.Final/netty-codec-http2-4.2.20.Final.jar (507 kB at 623 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/netty/netty-tcnative-classes/2.0.85.Final/netty-tcnative-classes-2.0.85.Final.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/io/netty/netty-resolver/4.2.20.Final/netty-resolver-4.2.20.Final.jar (33 kB at 40 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-junit/4.0.1/quarkus-junit-4.0.1.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/io/netty/netty-resolver-dns/4.2.20.Final/netty-resolver-dns-4.2.20.Final.jar (181 kB at 220 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-test-common/4.0.1/quarkus-test-common-4.0.1.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/io/netty/netty-codec-dns/4.2.20.Final/netty-codec-dns-4.2.20.Final.jar (74 kB at 89 kB/s)
+Downloaded from central: https://repo.maven.apache.org/maven2/io/netty/netty-codec-http/4.2.20.Final/netty-codec-http-4.2.20.Final.jar (687 kB at 829 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/com/google/code/gson/gson/2.15.0/gson-2.15.0.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/resolver/maven-resolver-transport-http/1.9.27/maven-resolver-transport-http-1.9.27.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/io/netty/netty-tcnative-classes/2.0.85.Final/netty-tcnative-classes-2.0.85.Final.jar (37 kB at 45 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/com/google/errorprone/error_prone_annotations/2.52.0/error_prone_annotations-2.52.0.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-test-common/4.0.1/quarkus-test-common-4.0.1.jar (151 kB at 179 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/resolver/maven-resolver-transport-file/1.9.27/maven-resolver-transport-file-1.9.27.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-junit/4.0.1/quarkus-junit-4.0.1.jar (207 kB at 245 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-bootstrap-gradle-resolver/4.0.1/quarkus-bootstrap-gradle-resolver-4.0.1.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/resolver/maven-resolver-transport-http/1.9.27/maven-resolver-transport-http-1.9.27.jar (60 kB at 71 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-junit-config/4.0.1/quarkus-junit-config-4.0.1.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/com/google/errorprone/error_prone_annotations/2.52.0/error_prone_annotations-2.52.0.jar (21 kB at 24 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-junit-common/4.0.1/quarkus-junit-common-4.0.1.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/resolver/maven-resolver-transport-file/1.9.27/maven-resolver-transport-file-1.9.27.jar (16 kB at 19 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/rest-assured/rest-assured/6.3.0/rest-assured-6.3.0.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/com/google/code/gson/gson/2.15.0/gson-2.15.0.jar (316 kB at 367 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/rest-assured/json-path/6.3.0/json-path-6.3.0.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-junit-config/4.0.1/quarkus-junit-config-4.0.1.jar (19 kB at 22 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/groovy/groovy-json/5.0.8/groovy-json-5.0.8.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-junit-common/4.0.1/quarkus-junit-common-4.0.1.jar (20 kB at 23 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/groovy/groovy/5.0.8/groovy-5.0.8.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/io/rest-assured/json-path/6.3.0/json-path-6.3.0.jar (61 kB at 69 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/rest-assured/rest-assured-common/6.3.0/rest-assured-common-6.3.0.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/io/rest-assured/rest-assured/6.3.0/rest-assured-6.3.0.jar (458 kB at 515 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/rest-assured/xml-path/6.3.0/xml-path-6.3.0.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/groovy/groovy-json/5.0.8/groovy-json-5.0.8.jar (139 kB at 155 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/groovy/groovy-xml/5.0.8/groovy-xml-5.0.8.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/io/rest-assured/rest-assured-common/6.3.0/rest-assured-common-6.3.0.jar (39 kB at 43 kB/s)
+Downloaded from central: https://repo.maven.apache.org/maven2/io/rest-assured/xml-path/6.3.0/xml-path-6.3.0.jar (71 kB at 78 kB/s)
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/groovy/groovy-xml/5.0.8/groovy-xml-5.0.8.jar (224 kB at 240 kB/s)
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-bootstrap-gradle-resolver/4.0.1/quarkus-bootstrap-gradle-resolver-4.0.1.jar (3.1 MB at 3.1 MB/s)
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/groovy/groovy/5.0.8/groovy-5.0.8.jar (8.1 MB at 6.7 MB/s)
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ inventory-service ---
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ inventory-service ---
+[INFO] Copying 1 resource from src/main/resources to target/classes
+[INFO] 
+[INFO] --- quarkus:4.0.1:generate-code (default-generate-code) @ inventory-service ---
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/platform/quarkus-bom-quarkus-platform-properties/4.0.1/quarkus-bom-quarkus-platform-properties-4.0.1.properties
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/platform/quarkus-bom-quarkus-platform-properties/4.0.1/quarkus-bom-quarkus-platform-properties-4.0.1.properties (712 B at 44 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-rest-data-hibernate-json-types/4.0.1/quarkus-rest-data-hibernate-json-types-4.0.1.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-rest-data-hibernate-json-types/4.0.1/quarkus-rest-data-hibernate-json-types-4.0.1.jar (16 kB at 680 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-rest-kotlin/4.0.1/quarkus-rest-kotlin-4.0.1.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-rest-kotlin/4.0.1/quarkus-rest-kotlin-4.0.1.jar (36 kB at 1.1 MB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-smallrye-health-deployment/4.0.1/quarkus-smallrye-health-deployment-4.0.1.pom
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-smallrye-fault-tolerance-deployment/4.0.1/quarkus-smallrye-fault-tolerance-deployment-4.0.1.pom
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-rest-jackson-deployment/4.0.1/quarkus-rest-jackson-deployment-4.0.1.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-rest-jackson-deployment/4.0.1/quarkus-rest-jackson-deployment-4.0.1.pom (4.5 kB at 249 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-rest-deployment/4.0.1/quarkus-rest-deployment-4.0.1.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-rest-deployment/4.0.1/quarkus-rest-deployment-4.0.1.pom (6.6 kB at 369 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/resteasy/reactive/resteasy-reactive-processor/4.0.1/resteasy-reactive-processor-4.0.1.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-smallrye-health-deployment/4.0.1/quarkus-smallrye-health-deployment-4.0.1.pom (4.1 kB at 42 kB/s)
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-smallrye-fault-tolerance-deployment/4.0.1/quarkus-smallrye-fault-tolerance-deployment-4.0.1.pom (3.1 kB at 30 kB/s)
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/resteasy/reactive/resteasy-reactive-processor/4.0.1/resteasy-reactive-processor-4.0.1.pom (2.7 kB at 114 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/resteasy/reactive/resteasy-reactive-common-processor/4.0.1/resteasy-reactive-common-processor-4.0.1.pom
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-arc-deployment/4.0.1/quarkus-arc-deployment-4.0.1.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/resteasy/reactive/resteasy-reactive-common-processor/4.0.1/resteasy-reactive-common-processor-4.0.1.pom (2.0 kB at 89 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-vertx-http-deployment/4.0.1/quarkus-vertx-http-deployment-4.0.1.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-arc-deployment/4.0.1/quarkus-arc-deployment-4.0.1.pom (3.5 kB at 186 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-smallrye-context-propagation-spi/4.0.1/quarkus-smallrye-context-propagation-spi-4.0.1.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-vertx-http-deployment/4.0.1/quarkus-vertx-http-deployment-4.0.1.pom (6.6 kB at 265 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-vertx-deployment/4.0.1/quarkus-vertx-deployment-4.0.1.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-smallrye-context-propagation-spi/4.0.1/quarkus-smallrye-context-propagation-spi-4.0.1.pom (1.0 kB at 52 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-devui-deployment-spi/4.0.1/quarkus-devui-deployment-spi-4.0.1.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-vertx-deployment/4.0.1/quarkus-vertx-deployment-4.0.1.pom (3.6 kB at 182 kB/s)
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-devui-deployment-spi/4.0.1/quarkus-devui-deployment-spi-4.0.1.pom (951 B at 48 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-devui-parent/4.0.1/quarkus-devui-parent-4.0.1.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-devui-parent/4.0.1/quarkus-devui-parent-4.0.1.pom (886 B at 52 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-devjsonrpc-deployment-spi/4.0.1/quarkus-devjsonrpc-deployment-spi-4.0.1.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-devjsonrpc-deployment-spi/4.0.1/quarkus-devjsonrpc-deployment-spi-4.0.1.pom (800 B at 44 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-devjsonrpc-parent/4.0.1/quarkus-devjsonrpc-parent-4.0.1.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-devjsonrpc-parent/4.0.1/quarkus-devjsonrpc-parent-4.0.1.pom (783 B at 44 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-arc-dev/4.0.1/quarkus-arc-dev-4.0.1.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-arc-dev/4.0.1/quarkus-arc-dev-4.0.1.pom (822 B at 48 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/arc/arc-processor/4.0.1/arc-processor-4.0.1.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/arc/arc-processor/4.0.1/arc-processor-4.0.1.pom (3.4 kB at 162 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-arc-test-supplement/4.0.1/quarkus-arc-test-supplement-4.0.1.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-arc-test-supplement/4.0.1/quarkus-arc-test-supplement-4.0.1.pom (814 B at 48 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-arc-test-supplement-decorator/4.0.1/quarkus-arc-test-supplement-decorator-4.0.1.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-arc-test-supplement-decorator/4.0.1/quarkus-arc-test-supplement-decorator-4.0.1.pom (1.3 kB at 83 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-smallrye-context-propagation-deployment/4.0.1/quarkus-smallrye-context-propagation-deployment-4.0.1.pom
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-tls-registry-deployment-spi/4.0.1/quarkus-tls-registry-deployment-spi-4.0.1.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-smallrye-context-propagation-deployment/4.0.1/quarkus-smallrye-context-propagation-deployment-4.0.1.pom (2.3 kB at 127 kB/s)
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-tls-registry-deployment-spi/4.0.1/quarkus-tls-registry-deployment-spi-4.0.1.pom (1.1 kB at 54 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-mutiny-deployment/4.0.1/quarkus-mutiny-deployment-4.0.1.pom
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-netty-deployment/4.0.1/quarkus-netty-deployment-4.0.1.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-mutiny-deployment/4.0.1/quarkus-mutiny-deployment-4.0.1.pom (2.2 kB at 97 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-smallrye-fault-tolerance-dev/4.0.1/quarkus-smallrye-fault-tolerance-dev-4.0.1.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-netty-deployment/4.0.1/quarkus-netty-deployment-4.0.1.pom (2.6 kB at 128 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-virtual-threads-deployment/4.0.1/quarkus-virtual-threads-deployment-4.0.1.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-virtual-threads-deployment/4.0.1/quarkus-virtual-threads-deployment-4.0.1.pom (2.0 kB at 98 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-jackson-spi/4.0.1/quarkus-jackson-spi-4.0.1.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-jackson-spi/4.0.1/quarkus-jackson-spi-4.0.1.pom (829 B at 46 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-vertx-deployment-spi/4.0.1/quarkus-vertx-deployment-spi-4.0.1.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-vertx-deployment-spi/4.0.1/quarkus-vertx-deployment-spi-4.0.1.pom (1.1 kB at 63 kB/s)
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-smallrye-fault-tolerance-dev/4.0.1/quarkus-smallrye-fault-tolerance-dev-4.0.1.pom (1.1 kB at 9.7 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-vertx-http-deployment-spi/4.0.1/quarkus-vertx-http-deployment-spi-4.0.1.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-vertx-http-deployment-spi/4.0.1/quarkus-vertx-http-deployment-spi-4.0.1.pom (956 B at 53 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-tls-registry-deployment/4.0.1/quarkus-tls-registry-deployment-4.0.1.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-tls-registry-deployment/4.0.1/quarkus-tls-registry-deployment-4.0.1.pom (3.7 kB at 230 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-credentials-deployment/4.0.1/quarkus-credentials-deployment-4.0.1.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-credentials-deployment/4.0.1/quarkus-credentials-deployment-4.0.1.pom (1.9 kB at 100 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-kubernetes-spi/4.0.1/quarkus-kubernetes-spi-4.0.1.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-kubernetes-spi/4.0.1/quarkus-kubernetes-spi-4.0.1.pom (1.2 kB at 67 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-kubernetes-parent/4.0.1/quarkus-kubernetes-parent-4.0.1.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-kubernetes-parent/4.0.1/quarkus-kubernetes-parent-4.0.1.pom (833 B at 40 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-security-spi/4.0.1/quarkus-security-spi-4.0.1.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-security-spi/4.0.1/quarkus-security-spi-4.0.1.pom (894 B at 47 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-rest-dev/4.0.1/quarkus-rest-dev-4.0.1.pom
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-jsonp-deployment/4.0.1/quarkus-jsonp-deployment-4.0.1.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-rest-dev/4.0.1/quarkus-rest-dev-4.0.1.pom (971 B at 42 kB/s)
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-jsonp-deployment/4.0.1/quarkus-jsonp-deployment-4.0.1.pom (1.7 kB at 96 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-rest-server-spi-deployment/4.0.1/quarkus-rest-server-spi-deployment-4.0.1.pom
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-smallrye-health-spi/4.0.1/quarkus-smallrye-health-spi-4.0.1.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-rest-server-spi-deployment/4.0.1/quarkus-rest-server-spi-deployment-4.0.1.pom (953 B at 53 kB/s)
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-smallrye-health-spi/4.0.1/quarkus-smallrye-health-spi-4.0.1.pom (769 B at 45 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-rest-spi-deployment/4.0.1/quarkus-rest-spi-deployment-4.0.1.pom
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-load-shedding-deployment-spi/4.0.1/quarkus-load-shedding-deployment-spi-4.0.1.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-rest-spi-deployment/4.0.1/quarkus-rest-spi-deployment-4.0.1.pom (895 B at 45 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-jaxrs-spi-deployment/4.0.1/quarkus-jaxrs-spi-deployment-4.0.1.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-jaxrs-spi-deployment/4.0.1/quarkus-jaxrs-spi-deployment-4.0.1.pom (773 B at 30 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-jaxrs-spi-parent/4.0.1/quarkus-jaxrs-spi-parent-4.0.1.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-jaxrs-spi-parent/4.0.1/quarkus-jaxrs-spi-parent-4.0.1.pom (717 B at 45 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-rest-common-deployment/4.0.1/quarkus-rest-common-deployment-4.0.1.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-rest-common-deployment/4.0.1/quarkus-rest-common-deployment-4.0.1.pom (3.9 kB at 247 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-rest-jackson-common-deployment/4.0.1/quarkus-rest-jackson-common-deployment-4.0.1.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-load-shedding-deployment-spi/4.0.1/quarkus-load-shedding-deployment-spi-4.0.1.pom (786 B at 7.5 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-load-shedding-parent/4.0.1/quarkus-load-shedding-parent-4.0.1.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-rest-jackson-common-deployment/4.0.1/quarkus-rest-jackson-common-deployment-4.0.1.pom (1.9 kB at 103 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-jackson-deployment/4.0.1/quarkus-jackson-deployment-4.0.1.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-jackson-deployment/4.0.1/quarkus-jackson-deployment-4.0.1.pom (2.4 kB at 125 kB/s)
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-load-shedding-parent/4.0.1/quarkus-load-shedding-parent-4.0.1.pom (791 B at 7.1 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-smallrye-openapi-spi/4.0.1/quarkus-smallrye-openapi-spi-4.0.1.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-smallrye-openapi-spi/4.0.1/quarkus-smallrye-openapi-spi-4.0.1.pom (927 B at 44 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-smallrye-openapi-parent/4.0.1/quarkus-smallrye-openapi-parent-4.0.1.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-smallrye-openapi-parent/4.0.1/quarkus-smallrye-openapi-parent-4.0.1.pom (771 B at 43 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/smallrye/smallrye-open-api-core/4.4.1/smallrye-open-api-core-4.4.1.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/io/smallrye/smallrye-open-api-core/4.4.1/smallrye-open-api-core-4.4.1.pom (11 kB at 632 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/smallrye/smallrye-open-api-parent/4.4.1/smallrye-open-api-parent-4.4.1.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/io/smallrye/smallrye-open-api-parent/4.4.1/smallrye-open-api-parent-4.4.1.pom (22 kB at 199 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/smallrye/smallrye-parent/52/smallrye-parent-52.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/io/smallrye/smallrye-parent/52/smallrye-parent-52.pom (6.0 kB at 317 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/jboss/resteasy/resteasy-bom/7.0.5.Final/resteasy-bom-7.0.5.Final.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/jboss/resteasy/resteasy-bom/7.0.5.Final/resteasy-bom-7.0.5.Final.pom (9.8 kB at 515 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/jboss/jboss-parent/53/jboss-parent-53.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/jboss/jboss-parent/53/jboss-parent-53.pom (103 kB at 909 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/eclipse/microprofile/openapi/microprofile-openapi-api/4.2/microprofile-openapi-api-4.2.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/eclipse/microprofile/openapi/microprofile-openapi-api/4.2/microprofile-openapi-api-4.2.pom (2.3 kB at 130 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/eclipse/microprofile/openapi/microprofile-openapi-parent/4.2/microprofile-openapi-parent-4.2.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/eclipse/microprofile/openapi/microprofile-openapi-parent/4.2/microprofile-openapi-parent-4.2.pom (4.8 kB at 208 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/smallrye/smallrye-open-api-model/4.4.1/smallrye-open-api-model-4.4.1.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/io/smallrye/smallrye-open-api-model/4.4.1/smallrye-open-api-model-4.4.1.pom (2.6 kB at 25 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-smallrye-health-dev/4.0.1/quarkus-smallrye-health-dev-4.0.1.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-smallrye-health-dev/4.0.1/quarkus-smallrye-health-dev-4.0.1.pom (836 B at 4.5 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-rest-jackson-deployment/4.0.1/quarkus-rest-jackson-deployment-4.0.1.jar
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-rest-jackson-common-deployment/4.0.1/quarkus-rest-jackson-common-deployment-4.0.1.jar
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-jackson-deployment/4.0.1/quarkus-jackson-deployment-4.0.1.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-jackson-deployment/4.0.1/quarkus-jackson-deployment-4.0.1.jar (23 kB at 1.4 MB/s)
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-rest-jackson-common-deployment/4.0.1/quarkus-rest-jackson-common-deployment-4.0.1.jar (7.8 kB at 412 kB/s)
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-rest-jackson-deployment/4.0.1/quarkus-rest-jackson-deployment-4.0.1.jar (105 kB at 5.2 MB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-jackson-spi/4.0.1/quarkus-jackson-spi-4.0.1.jar
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-smallrye-health-deployment/4.0.1/quarkus-smallrye-health-deployment-4.0.1.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-jackson-spi/4.0.1/quarkus-jackson-spi-4.0.1.jar (9.7 kB at 649 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-vertx-http-deployment/4.0.1/quarkus-vertx-http-deployment-4.0.1.jar
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-vertx-deployment/4.0.1/quarkus-vertx-deployment-4.0.1.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-vertx-http-deployment/4.0.1/quarkus-vertx-http-deployment-4.0.1.jar (161 kB at 7.0 MB/s)
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-vertx-deployment/4.0.1/quarkus-vertx-deployment-4.0.1.jar (54 kB at 2.1 MB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-tls-registry-deployment-spi/4.0.1/quarkus-tls-registry-deployment-spi-4.0.1.jar
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-netty-deployment/4.0.1/quarkus-netty-deployment-4.0.1.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-tls-registry-deployment-spi/4.0.1/quarkus-tls-registry-deployment-spi-4.0.1.jar (7.7 kB at 455 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-vertx-deployment-spi/4.0.1/quarkus-vertx-deployment-spi-4.0.1.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-netty-deployment/4.0.1/quarkus-netty-deployment-4.0.1.jar (44 kB at 2.1 MB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-vertx-http-deployment-spi/4.0.1/quarkus-vertx-http-deployment-spi-4.0.1.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-vertx-deployment-spi/4.0.1/quarkus-vertx-deployment-spi-4.0.1.jar (10 kB at 488 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-tls-registry-deployment/4.0.1/quarkus-tls-registry-deployment-4.0.1.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-vertx-http-deployment-spi/4.0.1/quarkus-vertx-http-deployment-spi-4.0.1.jar (19 kB at 1.0 MB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-credentials-deployment/4.0.1/quarkus-credentials-deployment-4.0.1.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-tls-registry-deployment/4.0.1/quarkus-tls-registry-deployment-4.0.1.jar (18 kB at 1.1 MB/s)
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-smallrye-health-deployment/4.0.1/quarkus-smallrye-health-deployment-4.0.1.jar (43 kB at 426 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-kubernetes-spi/4.0.1/quarkus-kubernetes-spi-4.0.1.jar
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-jsonp-deployment/4.0.1/quarkus-jsonp-deployment-4.0.1.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-credentials-deployment/4.0.1/quarkus-credentials-deployment-4.0.1.jar (9.5 kB at 593 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-smallrye-health-spi/4.0.1/quarkus-smallrye-health-spi-4.0.1.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-kubernetes-spi/4.0.1/quarkus-kubernetes-spi-4.0.1.jar (43 kB at 2.3 MB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-load-shedding-deployment-spi/4.0.1/quarkus-load-shedding-deployment-spi-4.0.1.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-jsonp-deployment/4.0.1/quarkus-jsonp-deployment-4.0.1.jar (10 kB at 564 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-smallrye-openapi-spi/4.0.1/quarkus-smallrye-openapi-spi-4.0.1.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-smallrye-health-spi/4.0.1/quarkus-smallrye-health-spi-4.0.1.jar (7.3 kB at 488 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/smallrye/smallrye-open-api-core/4.4.1/smallrye-open-api-core-4.4.1.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-smallrye-openapi-spi/4.0.1/quarkus-smallrye-openapi-spi-4.0.1.jar (9.4 kB at 588 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/eclipse/microprofile/openapi/microprofile-openapi-api/4.2/microprofile-openapi-api-4.2.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/org/eclipse/microprofile/openapi/microprofile-openapi-api/4.2/microprofile-openapi-api-4.2.jar (114 kB at 7.1 MB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/smallrye/smallrye-open-api-model/4.4.1/smallrye-open-api-model-4.4.1.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-load-shedding-deployment-spi/4.0.1/quarkus-load-shedding-deployment-spi-4.0.1.jar (7.3 kB at 73 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-smallrye-health-dev/4.0.1/quarkus-smallrye-health-dev-4.0.1.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/io/smallrye/smallrye-open-api-model/4.4.1/smallrye-open-api-model-4.4.1.jar (37 kB at 358 kB/s)
+Downloaded from central: https://repo.maven.apache.org/maven2/io/smallrye/smallrye-open-api-core/4.4.1/smallrye-open-api-core-4.4.1.jar (665 kB at 4.7 MB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-smallrye-fault-tolerance-deployment/4.0.1/quarkus-smallrye-fault-tolerance-deployment-4.0.1.jar
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-smallrye-context-propagation-deployment/4.0.1/quarkus-smallrye-context-propagation-deployment-4.0.1.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-smallrye-context-propagation-deployment/4.0.1/quarkus-smallrye-context-propagation-deployment-4.0.1.jar (24 kB at 1.4 MB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-mutiny-deployment/4.0.1/quarkus-mutiny-deployment-4.0.1.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-mutiny-deployment/4.0.1/quarkus-mutiny-deployment-4.0.1.jar (18 kB at 1.0 MB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-smallrye-fault-tolerance-dev/4.0.1/quarkus-smallrye-fault-tolerance-dev-4.0.1.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-smallrye-health-dev/4.0.1/quarkus-smallrye-health-dev-4.0.1.jar (11 kB at 102 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-arc-deployment/4.0.1/quarkus-arc-deployment-4.0.1.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-arc-deployment/4.0.1/quarkus-arc-deployment-4.0.1.jar (356 kB at 15 MB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-smallrye-context-propagation-spi/4.0.1/quarkus-smallrye-context-propagation-spi-4.0.1.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-smallrye-fault-tolerance-deployment/4.0.1/quarkus-smallrye-fault-tolerance-deployment-4.0.1.jar (49 kB at 455 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-devui-deployment-spi/4.0.1/quarkus-devui-deployment-spi-4.0.1.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-smallrye-context-propagation-spi/4.0.1/quarkus-smallrye-context-propagation-spi-4.0.1.jar (7.4 kB at 286 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-devjsonrpc-deployment-spi/4.0.1/quarkus-devjsonrpc-deployment-spi-4.0.1.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-devui-deployment-spi/4.0.1/quarkus-devui-deployment-spi-4.0.1.jar (64 kB at 3.8 MB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-arc-dev/4.0.1/quarkus-arc-dev-4.0.1.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-devjsonrpc-deployment-spi/4.0.1/quarkus-devjsonrpc-deployment-spi-4.0.1.jar (18 kB at 1.1 MB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/arc/arc-processor/4.0.1/arc-processor-4.0.1.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-arc-dev/4.0.1/quarkus-arc-dev-4.0.1.jar (25 kB at 1.4 MB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-arc-test-supplement/4.0.1/quarkus-arc-test-supplement-4.0.1.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-smallrye-fault-tolerance-dev/4.0.1/quarkus-smallrye-fault-tolerance-dev-4.0.1.jar (11 kB at 105 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-arc-test-supplement-decorator/4.0.1/quarkus-arc-test-supplement-decorator-4.0.1.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-arc-test-supplement/4.0.1/quarkus-arc-test-supplement-4.0.1.jar (13 kB at 602 kB/s)
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/arc/arc-processor/4.0.1/arc-processor-4.0.1.jar (829 kB at 23 MB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-rest-deployment/4.0.1/quarkus-rest-deployment-4.0.1.jar
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/resteasy/reactive/resteasy-reactive-processor/4.0.1/resteasy-reactive-processor-4.0.1.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-arc-test-supplement-decorator/4.0.1/quarkus-arc-test-supplement-decorator-4.0.1.jar (8.3 kB at 491 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/resteasy/reactive/resteasy-reactive-common-processor/4.0.1/resteasy-reactive-common-processor-4.0.1.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/resteasy/reactive/resteasy-reactive-processor/4.0.1/resteasy-reactive-processor-4.0.1.jar (153 kB at 8.1 MB/s)
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-rest-deployment/4.0.1/quarkus-rest-deployment-4.0.1.jar (178 kB at 8.1 MB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-rest-dev/4.0.1/quarkus-rest-dev-4.0.1.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/resteasy/reactive/resteasy-reactive-common-processor/4.0.1/resteasy-reactive-common-processor-4.0.1.jar (132 kB at 7.0 MB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-rest-server-spi-deployment/4.0.1/quarkus-rest-server-spi-deployment-4.0.1.jar
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-rest-spi-deployment/4.0.1/quarkus-rest-spi-deployment-4.0.1.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-rest-dev/4.0.1/quarkus-rest-dev-4.0.1.jar (10 kB at 625 kB/s)
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-rest-server-spi-deployment/4.0.1/quarkus-rest-server-spi-deployment-4.0.1.jar (16 kB at 1.1 MB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-jaxrs-spi-deployment/4.0.1/quarkus-jaxrs-spi-deployment-4.0.1.jar
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-security-spi/4.0.1/quarkus-security-spi-4.0.1.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-rest-spi-deployment/4.0.1/quarkus-rest-spi-deployment-4.0.1.jar (33 kB at 1.8 MB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-rest-common-deployment/4.0.1/quarkus-rest-common-deployment-4.0.1.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-jaxrs-spi-deployment/4.0.1/quarkus-jaxrs-spi-deployment-4.0.1.jar (7.1 kB at 443 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-virtual-threads-deployment/4.0.1/quarkus-virtual-threads-deployment-4.0.1.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-security-spi/4.0.1/quarkus-security-spi-4.0.1.jar (40 kB at 2.1 MB/s)
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-rest-common-deployment/4.0.1/quarkus-rest-common-deployment-4.0.1.jar (44 kB at 2.4 MB/s)
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-virtual-threads-deployment/4.0.1/quarkus-virtual-threads-deployment-4.0.1.jar (12 kB at 819 kB/s)
+[INFO] 
+[INFO] --- compiler:3.16.0:compile (default-compile) @ inventory-service ---
+Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-java/1.6.0/plexus-java-1.6.0.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-java/1.6.0/plexus-java-1.6.0.pom (4.1 kB at 216 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-languages/1.6.0/plexus-languages-1.6.0.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-languages/1.6.0/plexus-languages-1.6.0.pom (3.8 kB at 190 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus/27/plexus-27.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus/27/plexus-27.pom (36 kB at 1.7 MB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/com/github/javaparser/javaparser-core/3.28.2/javaparser-core-3.28.2.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/com/github/javaparser/javaparser-core/3.28.2/javaparser-core-3.28.2.pom (5.0 kB at 277 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/com/github/javaparser/javaparser-parent/3.28.2/javaparser-parent-3.28.2.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/com/github/javaparser/javaparser-parent/3.28.2/javaparser-parent-3.28.2.pom (26 kB at 1.4 MB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-compiler-api/2.17.0/plexus-compiler-api-2.17.0.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-compiler-api/2.17.0/plexus-compiler-api-2.17.0.pom (1.6 kB at 103 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-compiler/2.17.0/plexus-compiler-2.17.0.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-compiler/2.17.0/plexus-compiler-2.17.0.pom (6.9 kB at 346 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/4.0.3/plexus-utils-4.0.3.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/4.0.3/plexus-utils-4.0.3.pom (6.8 kB at 399 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-compiler-manager/2.17.0/plexus-compiler-manager-2.17.0.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-compiler-manager/2.17.0/plexus-compiler-manager-2.17.0.pom (1.8 kB at 81 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-xml/3.0.1/plexus-xml-3.0.1.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-xml/3.0.1/plexus-xml-3.0.1.pom (3.7 kB at 176 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus/18/plexus-18.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus/18/plexus-18.pom (29 kB at 1.3 MB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-compiler-javac/2.17.0/plexus-compiler-javac-2.17.0.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-compiler-javac/2.17.0/plexus-compiler-javac-2.17.0.pom (1.6 kB at 83 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-compilers/2.17.0/plexus-compilers-2.17.0.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-compilers/2.17.0/plexus-compilers-2.17.0.pom (1.3 kB at 51 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-java/1.6.0/plexus-java-1.6.0.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-java/1.6.0/plexus-java-1.6.0.jar (58 kB at 3.2 MB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/com/github/javaparser/javaparser-core/3.28.2/javaparser-core-3.28.2.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-compiler-api/2.17.0/plexus-compiler-api-2.17.0.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-compiler-manager/2.17.0/plexus-compiler-manager-2.17.0.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-xml/3.0.1/plexus-xml-3.0.1.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-compiler-javac/2.17.0/plexus-compiler-javac-2.17.0.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-compiler-manager/2.17.0/plexus-compiler-manager-2.17.0.jar (5.4 kB at 216 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/4.0.3/plexus-utils-4.0.3.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-compiler-api/2.17.0/plexus-compiler-api-2.17.0.jar (29 kB at 974 kB/s)
+Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-compiler-javac/2.17.0/plexus-compiler-javac-2.17.0.jar (31 kB at 1.0 MB/s)
+Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-xml/3.0.1/plexus-xml-3.0.1.jar (94 kB at 2.4 MB/s)
+Downloaded from central: https://repo.maven.apache.org/maven2/com/github/javaparser/javaparser-core/3.28.2/javaparser-core-3.28.2.jar (1.5 MB at 25 MB/s)
+Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/4.0.3/plexus-utils-4.0.3.jar (193 kB at 3.6 MB/s)
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 2 source files with javac [debug parameters release 25] to target/classes
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ inventory-service ---
+[INFO] skip non existing resourceDirectory /home/chema/Documents/inventory-service/src/test/resources
+[INFO] 
+[INFO] --- quarkus:4.0.1:generate-code-tests (default-generate-code-tests) @ inventory-service ---
+[INFO] 
+[INFO] --- compiler:3.16.0:testCompile (default-testCompile) @ inventory-service ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 2 source files with javac [debug parameters release 25] to target/test-classes
+[INFO] 
+[INFO] --- surefire:3.5.6:test (default-test) @ inventory-service ---
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-api/3.5.6/surefire-api-3.5.6.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-api/3.5.6/surefire-api-3.5.6.pom (3.7 kB at 176 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-logger-api/3.5.6/surefire-logger-api-3.5.6.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-logger-api/3.5.6/surefire-logger-api-3.5.6.pom (3.5 kB at 194 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-shared-utils/3.5.6/surefire-shared-utils-3.5.6.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-shared-utils/3.5.6/surefire-shared-utils-3.5.6.pom (4.0 kB at 233 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-extensions-api/3.5.6/surefire-extensions-api-3.5.6.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-extensions-api/3.5.6/surefire-extensions-api-3.5.6.pom (3.6 kB at 223 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/maven-surefire-common/3.5.6/maven-surefire-common-3.5.6.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/maven-surefire-common/3.5.6/maven-surefire-common-3.5.6.pom (7.3 kB at 383 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-booter/3.5.6/surefire-booter-3.5.6.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-booter/3.5.6/surefire-booter-3.5.6.pom (5.1 kB at 256 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-extensions-spi/3.5.6/surefire-extensions-spi-3.5.6.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-extensions-spi/3.5.6/surefire-extensions-spi-3.5.6.pom (1.7 kB at 90 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/resolver/maven-resolver-util/1.4.1/maven-resolver-util-1.4.1.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/resolver/maven-resolver-util/1.4.1/maven-resolver-util-1.4.1.pom (2.8 kB at 108 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/resolver/maven-resolver/1.4.1/maven-resolver-1.4.1.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/resolver/maven-resolver/1.4.1/maven-resolver-1.4.1.pom (18 kB at 757 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-parent/33/maven-parent-33.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-parent/33/maven-parent-33.pom (44 kB at 2.5 MB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/resolver/maven-resolver-api/1.4.1/maven-resolver-api-1.4.1.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/resolver/maven-resolver-api/1.4.1/maven-resolver-api-1.4.1.pom (2.6 kB at 146 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-common-artifact-filters/3.4.0/maven-common-artifact-filters-3.4.0.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-common-artifact-filters/3.4.0/maven-common-artifact-filters-3.4.0.pom (5.4 kB at 358 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-shared-components/42/maven-shared-components-42.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-shared-components/42/maven-shared-components-42.pom (3.8 kB at 236 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-java/1.5.2/plexus-java-1.5.2.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-java/1.5.2/plexus-java-1.5.2.pom (4.1 kB at 227 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-languages/1.5.2/plexus-languages-1.5.2.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-languages/1.5.2/plexus-languages-1.5.2.pom (3.9 kB at 227 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus/24/plexus-24.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus/24/plexus-24.pom (31 kB at 1.6 MB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/ow2/asm/asm/9.9.1/asm-9.9.1.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/ow2/asm/asm/9.9.1/asm-9.9.1.pom (2.4 kB at 148 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/com/thoughtworks/qdox/qdox/2.2.0/qdox-2.2.0.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/com/thoughtworks/qdox/qdox/2.2.0/qdox-2.2.0.pom (18 kB at 929 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-api/3.5.6/surefire-api-3.5.6.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-api/3.5.6/surefire-api-3.5.6.jar (174 kB at 7.9 MB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-logger-api/3.5.6/surefire-logger-api-3.5.6.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-shared-utils/3.5.6/surefire-shared-utils-3.5.6.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-extensions-api/3.5.6/surefire-extensions-api-3.5.6.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/maven-surefire-common/3.5.6/maven-surefire-common-3.5.6.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-booter/3.5.6/surefire-booter-3.5.6.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-logger-api/3.5.6/surefire-logger-api-3.5.6.jar (14 kB at 678 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-extensions-spi/3.5.6/surefire-extensions-spi-3.5.6.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-extensions-api/3.5.6/surefire-extensions-api-3.5.6.jar (26 kB at 1.2 MB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/resolver/maven-resolver-util/1.4.1/maven-resolver-util-1.4.1.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-booter/3.5.6/surefire-booter-3.5.6.jar (123 kB at 3.3 MB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/resolver/maven-resolver-api/1.4.1/maven-resolver-api-1.4.1.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/maven-surefire-common/3.5.6/maven-surefire-common-3.5.6.jar (317 kB at 8.6 MB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-common-artifact-filters/3.4.0/maven-common-artifact-filters-3.4.0.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-extensions-spi/3.5.6/surefire-extensions-spi-3.5.6.jar (8.2 kB at 190 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-java/1.5.2/plexus-java-1.5.2.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/resolver/maven-resolver-util/1.4.1/maven-resolver-util-1.4.1.jar (168 kB at 2.9 MB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/ow2/asm/asm/9.9.1/asm-9.9.1.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-common-artifact-filters/3.4.0/maven-common-artifact-filters-3.4.0.jar (58 kB at 860 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/com/thoughtworks/qdox/qdox/2.2.0/qdox-2.2.0.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/resolver/maven-resolver-api/1.4.1/maven-resolver-api-1.4.1.jar (149 kB at 2.0 MB/s)
+Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-java/1.5.2/plexus-java-1.5.2.jar (57 kB at 745 kB/s)
+Downloaded from central: https://repo.maven.apache.org/maven2/org/ow2/asm/asm/9.9.1/asm-9.9.1.jar (126 kB at 1.2 MB/s)
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-shared-utils/3.5.6/surefire-shared-utils-3.5.6.jar (3.0 MB at 28 MB/s)
+Downloaded from central: https://repo.maven.apache.org/maven2/com/thoughtworks/qdox/qdox/2.2.0/qdox-2.2.0.jar (353 kB at 3.2 MB/s)
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] --- quarkus:4.0.1:build (default-build) @ inventory-service ---
+[WARNING] [io.quarkus.maven.dependency] Artifact com.ecom:inventory-service does not have a defined module name; using computed name com.ecom.inventory.service
+[WARNING] [io.quarkus.maven.dependency] Artifact com.ecom:inventory-service does not have a defined module name; using computed name com.ecom.inventory.service
+[INFO] [io.quarkus.deployment.QuarkusAugmentor] Quarkus augmentation completed in 5094ms
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  28.513 s
+[INFO] Finished at: 2026-12-07T06:43:28-06:00
+[INFO] ------------------------------------------------------------------------
+chema@fedora:~/Documents/inventory-service$ cat << 'EOF' > Dockerfile
+FROM registry.access.redhat.com/ubi9/openjdk-25-runtime:1.24
+
+ENV LANGUAGE='en_US:en'
+
+COPY --chown=185 target/quarkus-app/lib/ /deployments/lib/
+COPY --chown=185 target/quarkus-app/*.jar /deployments/
+COPY --chown=185 target/quarkus-app/app/ /deployments/app/
+COPY --chown=185 target/quarkus-app/quarkus/ /deployments/quarkus/
+
+EXPOSE 8080
+USER 185
+ENV JAVA_OPTS_APPEND="-Dquarkus.http.host=0.0.0.0 -Djava.util.logging.manager=org.jboss.logmanager.LogManager"
+ENV JAVA_APP_JAR="/deployments/quarkus-run.jar"
+
+ENTRYPOINT [ "/opt/jboss/container/java/run/run-java.sh" ]
+EOF
+
+# Iniciar sesión en Docker Hub y subir v1.0.0
+podman login docker.io
+podman build -t docker.io/22140248/inventory-service:1.0.0 .
+podman push docker.io/22140248/inventory-service:1.0.0
+Username: 22140248
+Password: 
+Login Succeeded!
+STEP 1/11: FROM registry.access.redhat.com/ubi9/openjdk-25-runtime:1.24
+STEP 2/11: ENV LANGUAGE='en_US:en'
+--> 96c72c415604
+STEP 3/11: COPY --chown=185 target/quarkus-app/lib/ /deployments/lib/
+--> 3065c2d2fd0a
+STEP 4/11: COPY --chown=185 target/quarkus-app/*.jar /deployments/
+--> 67ef550b7207
+STEP 5/11: COPY --chown=185 target/quarkus-app/app/ /deployments/app/
+--> 95a7db1c60d0
+STEP 6/11: COPY --chown=185 target/quarkus-app/quarkus/ /deployments/quarkus/
+--> 0ff4f6fddabe
+STEP 7/11: EXPOSE 8080
+--> 4539b0f10746
+STEP 8/11: USER 185
+--> 6c8c5bd6a4c8
+STEP 9/11: ENV JAVA_OPTS_APPEND="-Dquarkus.http.host=0.0.0.0 -Djava.util.logging.manager=org.jboss.logmanager.LogManager"
+--> dc0f7be81a19
+STEP 10/11: ENV JAVA_APP_JAR="/deployments/quarkus-run.jar"
+--> 3ab4553e4e3f
+STEP 11/11: ENTRYPOINT [ "/opt/jboss/container/java/run/run-java.sh" ]
+COMMIT docker.io/22140248/inventory-service:1.0.0
+--> 6a830b31b633
+Successfully tagged docker.io/22140248/inventory-service:1.0.0
+6a830b31b63319d2044c0aa45310264ebcb4e2295411945e51ef2bc29c462adf
+Getting image source signatures
+Copying blob 7db513bb0925 done   | 
+Copying blob 11be2cb5d660 done   | 
+Copying blob 23cde0f4bc8c done   | 
+Copying blob 4dad4b4e79ba done   | 
+Copying blob 08430daa4ea7 skipped: already exists  
+Copying blob 2789facb1a5b skipped: already exists  
+Copying config 6a830b31b6 done   | 
+Writing manifest to image destination
+chema@fedora:~/Documents/inventory-service$ 
+chema@fedora:~/Documents/inventory-service$ 
+chema@fedora:~/Documents/inventory-service$ 
+chema@fedora:~/Documents/inventory-service$ mkdir -p k8s
+
+cat << 'EOF' > k8s/deployment-service.yaml
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: inventory-service
+  labels:
+    app: inventory-service
+    version: v1.0.0
+spec:
+  replicas: 2
+  strategy:
+    type: RollingUpdate
+    rollingUpdate:
+      maxSurge: 1
+      maxUnavailable: 0
+  selector:
+    matchLabels:
+      app: inventory-service
+  template:
+    metadata:
+      labels:
+        app: inventory-service
+        version: v1.0.0
+    spec:
+      containers:
+      - name: inventory-service
+        image: 22140248/inventory-service:1.0.0
+        imagePullPolicy: Always
+        ports:
+        - containerPort: 8080
+          name: http
+        resources:
+          requests:
+            cpu: "100m"
+            memory: "256Mi"
+          limits:
+            cpu: "500m"
+            memory: "512Mi"
+        startupProbe:
+          httpGet:
+            path: /health/started
+            port: 8080
+          initialDelaySeconds: 5
+          periodSeconds: 3
+          timeoutSeconds: 2
+          failureThreshold: 20
+        readinessProbe:
+          httpGet:
+            path: /health/ready
+            port: 8080
+          initialDelaySeconds: 5
+          periodSeconds: 5
+          timeoutSeconds: 2
+          failureThreshold: 2
+        livenessProbe:
+          httpGet:
+            path: /health/live
+            port: 8080
+          initialDelaySeconds: 10
+          periodSeconds: 10
+          timeoutSeconds: 2
+          failureThreshold: 3
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: inventory-service
+  labels:
+    app: inventory-service
+spec:
+  type: ClusterIP
+  selector:
+    app: inventory-service
+  ports:
+  - port: 80
+    targetPort: 8080
+    protocol: TCP
+    name: http
+EOF
+chema@fedora:~/Documents/inventory-service$ ls
+Dockerfile  k8s  mvnw  mvnw.cmd  pom.xml  README.md  src  target
+chema@fedora:~/Documents/inventory-service$ cd /home/chema/Documents/
+inventory-service/                           ITQ-Arq_Alta_Disponibilidad-catalog_service/ 
+ITQ-Admin_de_redes-Practicas/                resultados/                                  
+chema@fedora:~/Documents/inventory-service$ cd /home/chema/Documents/ITQ-Arq_Alta_Disponibilidad-catalog_service/
+.git/       k8s/        .mvn/       resultados/ src/        
+chema@fedora:~/Documents/inventory-service$ cd /home/chema/Documents/ITQ-Arq_Alta_Disponibilidad-catalog_service/k8s/
+chema@fedora:~/Documents/ITQ-Arq_Alta_Disponibilidad-catalog_service/k8s$ ls
+01-deployment.yaml  02-service.yaml
+chema@fedora:~/Documents/ITQ-Arq_Alta_Disponibilidad-catalog_service/k8s$ kubectl apply -f 01-deployment.yaml -f 02-service.yaml 
+deployment.apps/catalog-service created
+service/catalog-service created
+chema@fedora:~/Documents/ITQ-Arq_Alta_Disponibilidad-catalog_service/k8s$ kubectl get pods -l app=catalog-service
+NAME                               READY   STATUS    RESTARTS   AGE
+catalog-service-6bb88c8d76-8l2pz   1/1     Running   0          46s
+chema@fedora:~/Documents/ITQ-Arq_Alta_Disponibilidad-catalog_service/k8s$ cd /home/chema/Documents/
+inventory-service/                           ITQ-Arq_Alta_Disponibilidad-catalog_service/ 
+ITQ-Admin_de_redes-Practicas/                resultados/                                  
+chema@fedora:~/Documents/ITQ-Arq_Alta_Disponibilidad-catalog_service/k8s$ cd /home/chema/Documents/inventory-service/k8s/
+chema@fedora:~/Documents/inventory-service/k8s$ ls
+deployment-service.yaml
+chema@fedora:~/Documents/inventory-service/k8s$ kubectl apply -f deployment-service.yaml 
+deployment.apps/inventory-service created
+service/inventory-service created
+chema@fedora:~/Documents/inventory-service/k8s$ kubectl get pods -l app=inventory-service
+NAME                                 READY   STATUS    RESTARTS   AGE
+inventory-service-5656b4769c-6dvcf   1/1     Running   0          28s
+inventory-service-5656b4769c-mwgzb   1/1     Running   0          28s
+chema@fedora:~/Documents/inventory-service/k8s$ kubectl get pods
+NAME                                 READY   STATUS    RESTARTS   AGE
+catalog-service-6bb88c8d76-8l2pz     1/1     Running   0          2m6s
+inventory-service-5656b4769c-6dvcf   1/1     Running   0          41s
+inventory-service-5656b4769c-mwgzb   1/1     Running   0          41s
+chema@fedora:~/Documents/inventory-service/k8s$ kubectl get svc
+NAME                TYPE        CLUSTER-IP      EXTERNAL-IP   PORT(S)    AGE
+catalog-service     ClusterIP   10.96.27.169    <none>        8080/TCP   2m17s
+inventory-service   ClusterIP   10.96.169.228   <none>        80/TCP     52s
+kubernetes          ClusterIP   10.96.0.1       <none>        443/TCP    29m
+chema@fedora:~/Documents/inventory-service/k8s$ POD_NAME=$(kubectl get pods -l app=inventory-service -o jsonpath='{.items[0].metadata.name}')
+
+kubectl describe pod $POD_NAME | grep -E "Liveness:|Readiness:|Startup:"
+kubectl exec -it $POD_NAME -- curl -s localhost:8080/health/started
+kubectl exec -it $POD_NAME -- curl -s localhost:8080/health/ready
+kubectl exec -it $POD_NAME -- curl -s localhost:8080/health/live
+    Liveness:     http-get http://:8080/health/live delay=10s timeout=2s period=10s successThreshold=1 failureThreshold=3
+    Readiness:    http-get http://:8080/health/ready delay=5s timeout=2s period=5s successThreshold=1 failureThreshold=2
+    Startup:      http-get http://:8080/health/started delay=5s timeout=2s period=3s successThreshold=1 failureThreshold=20
+{
+    "status": "UP",
+    "checks": [
+    ]
+{
+    "status": "UP",
+    "checks": [
+    ]
+{
+    "status": "UP",
+    "checks": [
+        {
+            "name": "alive",
+            "status": "UP"
+        }
+    ]
+chema@fedora:~/Documents/inventory-service/k8s$ TARGET_POD=$(kubectl get pods -l app=inventory-service -o jsonpath='{.items[0].metadata.name}')
+kubectl delete pod $TARGET_POD
+pod "inventory-service-5656b4769c-6dvcf" deleted from default namespace
+chema@fedora:~/Documents/inventory-service/k8s$ cd ..
+chema@fedora:~/Documents/inventory-service$ cat << 'EOF' > src/main/java/com/ecom/inventory/InventoryResource.java
+package com.ecom.inventory;
+
+import jakarta.ws.rs.GET;
+import jakarta.ws.rs.Path;
+import jakarta.ws.rs.Produces;
+import jakarta.ws.rs.core.MediaType;
+
+@Path("/v1/inventory")
+public class InventoryResource {
+
+    @GET
+    @Produces(MediaType.APPLICATION_JSON)
+    public InventoryStatus getStatus() {
+        return new InventoryStatus("inventory-service", "UP", System.currentTimeMillis(), "v1.1.0");
+    }
+
+    public record InventoryStatus(String service, String status, long timestamp, String version) {}
+}
+EOF
+chema@fedora:~/Documents/inventory-service$ mvn clean package -DskipTests
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::staticFieldBase has been called by com.google.inject.internal.aop.HiddenClassDefiner (file:/usr/share/maven/lib/guice-5.1.0-classes.jar)
+WARNING: Please consider reporting this to the maintainers of class com.google.inject.internal.aop.HiddenClassDefiner
+WARNING: sun.misc.Unsafe::staticFieldBase will be removed in a future release
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ---------------------< com.ecom:inventory-service >---------------------
+[INFO] Building inventory-service 1.0.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] ------------------------------[ quarkus ]-------------------------------
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ inventory-service ---
+[INFO] Deleting /home/chema/Documents/inventory-service/target
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ inventory-service ---
+[INFO] Copying 1 resource from src/main/resources to target/classes
+[INFO] 
+[INFO] --- quarkus:4.0.1:generate-code (default-generate-code) @ inventory-service ---
+[INFO] 
+[INFO] --- compiler:3.16.0:compile (default-compile) @ inventory-service ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 2 source files with javac [debug parameters release 25] to target/classes
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ inventory-service ---
+[INFO] skip non existing resourceDirectory /home/chema/Documents/inventory-service/src/test/resources
+[INFO] 
+[INFO] --- quarkus:4.0.1:generate-code-tests (default-generate-code-tests) @ inventory-service ---
+[INFO] 
+[INFO] --- compiler:3.16.0:testCompile (default-testCompile) @ inventory-service ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 2 source files with javac [debug parameters release 25] to target/test-classes
+[INFO] 
+[INFO] --- surefire:3.5.6:test (default-test) @ inventory-service ---
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] --- quarkus:4.0.1:build (default-build) @ inventory-service ---
+[WARNING] [io.quarkus.maven.dependency] Artifact com.ecom:inventory-service does not have a defined module name; using computed name com.ecom.inventory.service
+[INFO] [io.quarkus.deployment.QuarkusAugmentor] Quarkus augmentation completed in 5011ms
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  13.900 s
+[INFO] Finished at: 2026-12-07T06:53:38-06:00
+[INFO] ------------------------------------------------------------------------
+chema@fedora:~/Documents/inventory-service$ podman build -t docker.io/22140248/inventory-service:1.1.0 .
+STEP 1/11: FROM registry.access.redhat.com/ubi9/openjdk-25-runtime:1.24
+STEP 2/11: ENV LANGUAGE='en_US:en'
+--> Using cache 96c72c415604e57d0baf8a50e18f25220efdb8d80017f1e1638720893e8fe5f0
+--> 96c72c415604
+STEP 3/11: COPY --chown=185 target/quarkus-app/lib/ /deployments/lib/
+--> Using cache 3065c2d2fd0ab584bd305470f7556725f8d38aa8f66398cc5237e2d6188244e6
+--> 3065c2d2fd0a
+STEP 4/11: COPY --chown=185 target/quarkus-app/*.jar /deployments/
+--> 4c6fe064a690
+STEP 5/11: COPY --chown=185 target/quarkus-app/app/ /deployments/app/
+--> 6bbf9ad25eaa
+STEP 6/11: COPY --chown=185 target/quarkus-app/quarkus/ /deployments/quarkus/
+--> 9dd92d05ec3f
+STEP 7/11: EXPOSE 8080
+--> b61237725ca1
+STEP 8/11: USER 185
+--> c456730d2fa0
+STEP 9/11: ENV JAVA_OPTS_APPEND="-Dquarkus.http.host=0.0.0.0 -Djava.util.logging.manager=org.jboss.logmanager.LogManager"
+--> 50e0d30a4995
+STEP 10/11: ENV JAVA_APP_JAR="/deployments/quarkus-run.jar"
+--> 35db7ca43981
+STEP 11/11: ENTRYPOINT [ "/opt/jboss/container/java/run/run-java.sh" ]
+COMMIT docker.io/22140248/inventory-service:1.1.0
+--> 27332421bf33
+Successfully tagged docker.io/22140248/inventory-service:1.1.0
+27332421bf33a26a760aa1cb6bf422b22a09139497cf5b4b4cde0833c2851009
+chema@fedora:~/Documents/inventory-service$ podman push docker.io/22140248/inventory-service:1.1.0
+Getting image source signatures
+Copying blob 08430daa4ea7 skipped: already exists  
+Copying blob cdc7df067a9f done   | 
+Copying blob 2789facb1a5b skipped: already exists  
+Copying blob d81760ef08da skipped: already exists  
+Copying blob 0321d8a8ab5e done   | 
+Copying blob e591c20c7476 done   | 
+Copying config 27332421bf done   | 
+Writing manifest to image destination
+chema@fedora:~/Documents/inventory-service$ #Evidencia
+chema@fedora:~/Documents/inventory-service$ kubectl get pods
+kubectl get svc
+NAME                                 READY   STATUS    RESTARTS   AGE
+catalog-service-6bb88c8d76-8l2pz     1/1     Running   0          9m31s
+inventory-service-5656b4769c-crnhv   1/1     Running   0          46s
+inventory-service-5656b4769c-sjb8p   1/1     Running   0          35s
+NAME                TYPE        CLUSTER-IP      EXTERNAL-IP   PORT(S)    AGE
+catalog-service     ClusterIP   10.96.27.169    <none>        8080/TCP   9m31s
+inventory-service   ClusterIP   10.96.169.228   <none>        80/TCP     8m6s
+kubernetes          ClusterIP   10.96.0.1       <none>        443/TCP    36m
+chema@fedora:~/Documents/inventory-service$ kubectl describe pod $(kubectl get pods -l app=inventory-service -o jsonpath='{.items[0].metadata.name}')
+Name:             inventory-service-5656b4769c-crnhv
+Namespace:        default
+Priority:         0
+Service Account:  default
+Node:             lab-k8s-control-plane/10.89.0.2
+Start Time:       Mon, 07 Dec 2026 06:55:51 -0600
+Labels:           app=inventory-service
+                  pod-template-hash=5656b4769c
+                  version=v1.0.0
+Annotations:      <none>
+Status:           Running
+IP:               10.244.0.15
+IPs:
+  IP:           10.244.0.15
+Controlled By:  ReplicaSet/inventory-service-5656b4769c
+Containers:
+  inventory-service:
+    Container ID:   containerd://ef7e6c2d3a03be9cb0cdb5f41dbaf80dc10277cec2e6bb8e4b05ad24d58f9667
+    Image:          22140248/inventory-service:1.0.0
+    Image ID:       docker.io/22140248/inventory-service@sha256:13b2fc372844fe58d963b9e413402f93ab987a56007ea456e6b588f251e71a14
+    Port:           8080/TCP (http)
+    Host Port:      0/TCP (http)
+    State:          Running
+      Started:      Mon, 07 Dec 2026 06:55:52 -0600
+    Ready:          True
+    Restart Count:  0
+    Limits:
+      cpu:     500m
+      memory:  512Mi
+    Requests:
+      cpu:        100m
+      memory:     256Mi
+    Liveness:     http-get http://:8080/health/live delay=10s timeout=2s period=10s successThreshold=1 failureThreshold=3
+    Readiness:    http-get http://:8080/health/ready delay=5s timeout=2s period=5s successThreshold=1 failureThreshold=2
+    Startup:      http-get http://:8080/health/started delay=5s timeout=2s period=3s successThreshold=1 failureThreshold=20
+    Environment:  <none>
+    Mounts:
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-l9zf2 (ro)
+Conditions:
+  Type                        Status
+  PodReadyToStartContainers   True 
+  Initialized                 True 
+  Ready                       True 
+  ContainersReady             True 
+  PodScheduled                True 
+Volumes:
+  kube-api-access-l9zf2:
+    Type:                    Projected (a volume that contains injected data from multiple sources)
+    TokenExpirationSeconds:  3607
+    ConfigMapName:           kube-root-ca.crt
+    Optional:                false
+    DownwardAPI:             true
+QoS Class:                   Burstable
+Node-Selectors:              <none>
+Tolerations:                 node.kubernetes.io/not-ready:NoExecute op=Exists for 300s
+                             node.kubernetes.io/unreachable:NoExecute op=Exists for 300s
+Events:
+  Type     Reason     Age   From               Message
+  ----     ------     ----  ----               -------
+  Normal   Scheduled  52s   default-scheduler  Successfully assigned default/inventory-service-5656b4769c-crnhv to lab-k8s-control-plane
+  Normal   Pulling    52s   kubelet            spec.containers{inventory-service}: Pulling image "22140248/inventory-service:1.0.0"
+  Normal   Pulled     51s   kubelet            spec.containers{inventory-service}: Successfully pulled image "22140248/inventory-service:1.0.0" in 682ms (682ms including waiting). Image size: 180218956 bytes.
+  Normal   Created    51s   kubelet            spec.containers{inventory-service}: Container created
+  Normal   Started    51s   kubelet            spec.containers{inventory-service}: Container started
+  Warning  Unhealthy  46s   kubelet            spec.containers{inventory-service}: Startup probe failed: Get "http://10.244.0.15:8080/health/started": dial tcp 10.244.0.15:8080: connect: connection refused
+chema@fedora:~/Documents/inventory-service$ kubectl get events --sort-by='.metadata.creationTimestamp'
+LAST SEEN   TYPE      REASON                              OBJECT                                    MESSAGE
+36m         Normal    NodeHasSufficientMemory             node/lab-k8s-control-plane                Node lab-k8s-control-plane status is now: NodeHasSufficientMemory
+36m         Warning   PossibleMemoryBackedVolumesOnDisk   node/lab-k8s-control-plane                The tmpfs noswap option is not supported. Memory-backed volumes (e.g. secrets, emptyDirs, etc.) might be swapped to disk and should no longer be considered secure.
+36m         Normal    NodeHasSufficientPID                node/lab-k8s-control-plane                Node lab-k8s-control-plane status is now: NodeHasSufficientPID
+36m         Normal    Starting                            node/lab-k8s-control-plane                Starting kubelet.
+36m         Warning   FailedNodeAllocatableEnforcement    node/lab-k8s-control-plane                Failed to update Node Allocatable Limits ["kubelet" "kubepods"]: openat2 /sys/fs/cgroup/kubelet.slice/kubelet-kubepods.slice/cpuset.cpus: no such file or directory
+36m         Normal    NodeHasNoDiskPressure               node/lab-k8s-control-plane                Node lab-k8s-control-plane status is now: NodeHasNoDiskPressure
+36m         Normal    Starting                            node/lab-k8s-control-plane                Starting kubelet.
+36m         Warning   PossibleMemoryBackedVolumesOnDisk   node/lab-k8s-control-plane                The tmpfs noswap option is not supported. Memory-backed volumes (e.g. secrets, emptyDirs, etc.) might be swapped to disk and should no longer be considered secure.
+36m         Normal    NodeHasNoDiskPressure               node/lab-k8s-control-plane                Node lab-k8s-control-plane status is now: NodeHasNoDiskPressure
+36m         Normal    NodeHasSufficientPID                node/lab-k8s-control-plane                Node lab-k8s-control-plane status is now: NodeHasSufficientPID
+105s        Warning   FailedNodeAllocatableEnforcement    node/lab-k8s-control-plane                Failed to update Node Allocatable Limits ["kubelet" "kubepods"]: openat2 /sys/fs/cgroup/kubelet.slice/kubelet-kubepods.slice/cpuset.cpus: no such file or directory
+36m         Normal    NodeHasSufficientMemory             node/lab-k8s-control-plane                Node lab-k8s-control-plane status is now: NodeHasSufficientMemory
+36m         Normal    RegisteredNode                      node/lab-k8s-control-plane                Node lab-k8s-control-plane event: Registered Node lab-k8s-control-plane in Controller
+36m         Normal    Starting                            node/lab-k8s-control-plane                
+36m         Normal    NodeReady                           node/lab-k8s-control-plane                Node lab-k8s-control-plane status is now: NodeReady
+34m         Normal    SuccessfulCreate                    replicaset/core-demo-quarkus-5c4869cd8b   Created pod: core-demo-quarkus-5c4869cd8b-qfqf4
+34m         Normal    Scheduled                           pod/core-demo-quarkus-5c4869cd8b-qfqf4    Successfully assigned default/core-demo-quarkus-5c4869cd8b-qfqf4 to lab-k8s-control-plane
+34m         Normal    Scheduled                           pod/core-demo-quarkus-5c4869cd8b-22wxv    Successfully assigned default/core-demo-quarkus-5c4869cd8b-22wxv to lab-k8s-control-plane
+34m         Normal    ScalingReplicaSet                   deployment/core-demo-quarkus              Scaled up replica set core-demo-quarkus-5c4869cd8b from 0 to 2
+34m         Normal    SuccessfulCreate                    replicaset/core-demo-quarkus-5c4869cd8b   Created pod: core-demo-quarkus-5c4869cd8b-22wxv
+34m         Normal    Pulling                             pod/core-demo-quarkus-5c4869cd8b-qfqf4    Pulling image "22140248/catalog-service:1.0.0"
+34m         Normal    Pulling                             pod/core-demo-quarkus-5c4869cd8b-22wxv    Pulling image "22140248/catalog-service:1.0.0"
+34m         Normal    Pulled                              pod/core-demo-quarkus-5c4869cd8b-qfqf4    Successfully pulled image "22140248/catalog-service:1.0.0" in 676ms (12.296s including waiting). Image size: 179242258 bytes.
+34m         Normal    Created                             pod/core-demo-quarkus-5c4869cd8b-qfqf4    Container created
+34m         Normal    Created                             pod/core-demo-quarkus-5c4869cd8b-22wxv    Container created
+34m         Normal    Started                             pod/core-demo-quarkus-5c4869cd8b-22wxv    Container started
+34m         Normal    Pulled                              pod/core-demo-quarkus-5c4869cd8b-22wxv    Successfully pulled image "22140248/catalog-service:1.0.0" in 11.639s (11.639s including waiting). Image size: 179242258 bytes.
+34m         Normal    Started                             pod/core-demo-quarkus-5c4869cd8b-qfqf4    Container started
+30m         Normal    Killing                             pod/core-demo-quarkus-5c4869cd8b-qfqf4    Stopping container quarkus-app
+30m         Normal    Killing                             pod/core-demo-quarkus-5c4869cd8b-22wxv    Stopping container quarkus-app
+9m45s       Normal    ScalingReplicaSet                   deployment/catalog-service                Scaled up replica set catalog-service-6bb88c8d76 from 0 to 1
+9m45s       Normal    Scheduled                           pod/catalog-service-6bb88c8d76-8l2pz      Successfully assigned default/catalog-service-6bb88c8d76-8l2pz to lab-k8s-control-plane
+9m45s       Normal    SuccessfulCreate                    replicaset/catalog-service-6bb88c8d76     Created pod: catalog-service-6bb88c8d76-8l2pz
+9m45s       Normal    Started                             pod/catalog-service-6bb88c8d76-8l2pz      Container started
+9m45s       Normal    Created                             pod/catalog-service-6bb88c8d76-8l2pz      Container created
+9m45s       Normal    Pulled                              pod/catalog-service-6bb88c8d76-8l2pz      Container image "22140248/catalog-service:1.0.0" already present on machine and can be accessed by the pod
+8m20s       Normal    SuccessfulCreate                    replicaset/inventory-service-5656b4769c   Created pod: inventory-service-5656b4769c-mwgzb
+8m20s       Normal    ScalingReplicaSet                   deployment/inventory-service              Scaled up replica set inventory-service-5656b4769c from 0 to 2
+8m20s       Normal    Scheduled                           pod/inventory-service-5656b4769c-6dvcf    Successfully assigned default/inventory-service-5656b4769c-6dvcf to lab-k8s-control-plane
+8m20s       Normal    Scheduled                           pod/inventory-service-5656b4769c-mwgzb    Successfully assigned default/inventory-service-5656b4769c-mwgzb to lab-k8s-control-plane
+8m20s       Normal    SuccessfulCreate                    replicaset/inventory-service-5656b4769c   Created pod: inventory-service-5656b4769c-6dvcf
+8m19s       Normal    Pulling                             pod/inventory-service-5656b4769c-mwgzb    Pulling image "22140248/inventory-service:1.0.0"
+8m19s       Normal    Pulling                             pod/inventory-service-5656b4769c-6dvcf    Pulling image "22140248/inventory-service:1.0.0"
+8m15s       Normal    Started                             pod/inventory-service-5656b4769c-mwgzb    Container started
+8m15s       Normal    Created                             pod/inventory-service-5656b4769c-mwgzb    Container created
+8m15s       Normal    Pulled                              pod/inventory-service-5656b4769c-mwgzb    Successfully pulled image "22140248/inventory-service:1.0.0" in 626ms (4.326s including waiting). Image size: 180218956 bytes.
+8m15s       Normal    Started                             pod/inventory-service-5656b4769c-6dvcf    Container started
+8m15s       Normal    Created                             pod/inventory-service-5656b4769c-6dvcf    Container created
+8m15s       Normal    Pulled                              pod/inventory-service-5656b4769c-6dvcf    Successfully pulled image "22140248/inventory-service:1.0.0" in 3.711s (3.711s including waiting). Image size: 180218956 bytes.
+8m10s       Warning   Unhealthy                           pod/inventory-service-5656b4769c-6dvcf    Startup probe failed: Get "http://10.244.0.8:8080/health/started": dial tcp 10.244.0.8:8080: connect: connection refused
+8m10s       Warning   Unhealthy                           pod/inventory-service-5656b4769c-mwgzb    Startup probe failed: Get "http://10.244.0.9:8080/health/started": dial tcp 10.244.0.9:8080: connect: connection refused
+34s         Warning   Unhealthy                           pod/catalog-service-6bb88c8d76-8l2pz      Readiness probe failed: HTTP probe failed with statuscode: 503
+4m38s       Normal    Scheduled                           pod/inventory-service-5656b4769c-p28t9    Successfully assigned default/inventory-service-5656b4769c-p28t9 to lab-k8s-control-plane
+4m38s       Normal    Killing                             pod/inventory-service-5656b4769c-6dvcf    Stopping container inventory-service
+4m38s       Normal    SuccessfulCreate                    replicaset/inventory-service-5656b4769c   Created pod: inventory-service-5656b4769c-p28t9
+4m37s       Normal    Pulling                             pod/inventory-service-5656b4769c-p28t9    Pulling image "22140248/inventory-service:1.0.0"
+4m36s       Normal    Started                             pod/inventory-service-5656b4769c-p28t9    Container started
+4m36s       Normal    Pulled                              pod/inventory-service-5656b4769c-p28t9    Successfully pulled image "22140248/inventory-service:1.0.0" in 648ms (648ms including waiting). Image size: 180218956 bytes.
+4m36s       Normal    Created                             pod/inventory-service-5656b4769c-p28t9    Container created
+4m31s       Warning   Unhealthy                           pod/inventory-service-5656b4769c-p28t9    Startup probe failed: Get "http://10.244.0.10:8080/health/started": dial tcp 10.244.0.10:8080: connect: connection refused
+2m5s        Normal    Scheduled                           pod/load-gen                              Successfully assigned default/load-gen to lab-k8s-control-plane
+2m4s        Normal    Pulling                             pod/load-gen                              Pulling image "busybox"
+2m2s        Normal    Started                             pod/load-gen                              Container started
+2m2s        Normal    Pulled                              pod/load-gen                              Successfully pulled image "busybox" in 2.238s (2.238s including waiting). Image size: 2236767 bytes.
+2m2s        Normal    Created                             pod/load-gen                              Container created
+2m          Normal    ScalingReplicaSet                   deployment/inventory-service              Scaled up replica set inventory-service-6c66dcf5b8 from 0 to 1
+2m          Normal    Scheduled                           pod/inventory-service-6c66dcf5b8-b4k9t    Successfully assigned default/inventory-service-6c66dcf5b8-b4k9t to lab-k8s-control-plane
+2m          Normal    SuccessfulCreate                    replicaset/inventory-service-6c66dcf5b8   Created pod: inventory-service-6c66dcf5b8-b4k9t
+119s        Normal    Pulling                             pod/inventory-service-6c66dcf5b8-b4k9t    Pulling image "22140248/inventory-service:1.1.0"
+117s        Normal    Pulled                              pod/inventory-service-6c66dcf5b8-b4k9t    Successfully pulled image "22140248/inventory-service:1.1.0" in 2.241s (2.241s including waiting). Image size: 180219008 bytes.
+117s        Normal    Started                             pod/inventory-service-6c66dcf5b8-b4k9t    Container started
+117s        Normal    Created                             pod/inventory-service-6c66dcf5b8-b4k9t    Container created
+109s        Normal    Killing                             pod/inventory-service-5656b4769c-p28t9    Stopping container inventory-service
+109s        Normal    Scheduled                           pod/inventory-service-6c66dcf5b8-ntsrr    Successfully assigned default/inventory-service-6c66dcf5b8-ntsrr to lab-k8s-control-plane
+109s        Normal    SuccessfulCreate                    replicaset/inventory-service-6c66dcf5b8   Created pod: inventory-service-6c66dcf5b8-ntsrr
+109s        Normal    SuccessfulDelete                    replicaset/inventory-service-5656b4769c   Deleted pod: inventory-service-5656b4769c-p28t9
+109s        Normal    ScalingReplicaSet                   deployment/inventory-service              Scaled up replica set inventory-service-6c66dcf5b8 from 1 to 2
+109s        Normal    ScalingReplicaSet                   deployment/inventory-service              Scaled down replica set inventory-service-5656b4769c from 2 to 1
+108s        Normal    Pulled                              pod/inventory-service-6c66dcf5b8-ntsrr    Successfully pulled image "22140248/inventory-service:1.1.0" in 650ms (651ms including waiting). Image size: 180219008 bytes.
+108s        Normal    Pulling                             pod/inventory-service-6c66dcf5b8-ntsrr    Pulling image "22140248/inventory-service:1.1.0"
+108s        Normal    Started                             pod/inventory-service-6c66dcf5b8-ntsrr    Container started
+108s        Normal    Created                             pod/inventory-service-6c66dcf5b8-ntsrr    Container created
+103s        Warning   Unhealthy                           pod/inventory-service-6c66dcf5b8-ntsrr    Startup probe failed: Get "http://10.244.0.13:8080/health/started": dial tcp 10.244.0.13:8080: connect: connection refused
+98s         Normal    Killing                             pod/load-gen                              Stopping container load-gen
+98s         Normal    ScalingReplicaSet                   deployment/inventory-service              Scaled down replica set inventory-service-5656b4769c from 1 to 0
+98s         Normal    Scheduled                           pod/load-gen                              Successfully assigned default/load-gen to lab-k8s-control-plane
+98s         Normal    SuccessfulDelete                    replicaset/inventory-service-5656b4769c   Deleted pod: inventory-service-5656b4769c-mwgzb
+98s         Normal    Killing                             pod/inventory-service-5656b4769c-mwgzb    Stopping container inventory-service
+97s         Normal    Pulling                             pod/load-gen                              Pulling image "busybox"
+97s         Normal    Pulled                              pod/load-gen                              Successfully pulled image "busybox" in 604ms (604ms including waiting). Image size: 2236767 bytes.
+97s         Normal    Created                             pod/load-gen                              Container created
+97s         Normal    Started                             pod/load-gen                              Container started
+69s         Normal    Killing                             pod/load-gen                              Stopping container load-gen
+60s         Normal    Scheduled                           pod/inventory-service-5656b4769c-crnhv    Successfully assigned default/inventory-service-5656b4769c-crnhv to lab-k8s-control-plane
+60s         Normal    SuccessfulCreate                    replicaset/inventory-service-5656b4769c   Created pod: inventory-service-5656b4769c-crnhv
+60s         Normal    Pulling                             pod/inventory-service-5656b4769c-crnhv    Pulling image "22140248/inventory-service:1.0.0"
+60s         Normal    ScalingReplicaSet                   deployment/inventory-service              Scaled up replica set inventory-service-5656b4769c from 0 to 1
+59s         Normal    Pulled                              pod/inventory-service-5656b4769c-crnhv    Successfully pulled image "22140248/inventory-service:1.0.0" in 682ms (682ms including waiting). Image size: 180218956 bytes.
+59s         Normal    Created                             pod/inventory-service-5656b4769c-crnhv    Container created
+59s         Normal    Started                             pod/inventory-service-5656b4769c-crnhv    Container started
+54s         Warning   Unhealthy                           pod/inventory-service-5656b4769c-crnhv    Startup probe failed: Get "http://10.244.0.15:8080/health/started": dial tcp 10.244.0.15:8080: connect: connection refused
+49s         Normal    SuccessfulDelete                    replicaset/inventory-service-6c66dcf5b8   Deleted pod: inventory-service-6c66dcf5b8-ntsrr
+49s         Normal    Pulling                             pod/inventory-service-5656b4769c-sjb8p    Pulling image "22140248/inventory-service:1.0.0"
+49s         Normal    SuccessfulCreate                    replicaset/inventory-service-5656b4769c   Created pod: inventory-service-5656b4769c-sjb8p
+49s         Normal    Killing                             pod/inventory-service-6c66dcf5b8-ntsrr    Stopping container inventory-service
+49s         Normal    ScalingReplicaSet                   deployment/inventory-service              Scaled up replica set inventory-service-5656b4769c from 1 to 2
+49s         Normal    ScalingReplicaSet                   deployment/inventory-service              Scaled down replica set inventory-service-6c66dcf5b8 from 2 to 1
+49s         Normal    Scheduled                           pod/inventory-service-5656b4769c-sjb8p    Successfully assigned default/inventory-service-5656b4769c-sjb8p to lab-k8s-control-plane
+48s         Warning   Unhealthy                           pod/inventory-service-6c66dcf5b8-ntsrr    Readiness probe failed: Get "http://10.244.0.13:8080/health/ready": dial tcp 10.244.0.13:8080: connect: connection refused
+48s         Normal    Pulled                              pod/inventory-service-5656b4769c-sjb8p    Successfully pulled image "22140248/inventory-service:1.0.0" in 604ms (604ms including waiting). Image size: 180218956 bytes.
+48s         Normal    Created                             pod/inventory-service-5656b4769c-sjb8p    Container created
+48s         Normal    Started                             pod/inventory-service-5656b4769c-sjb8p    Container started
+43s         Warning   Unhealthy                           pod/inventory-service-5656b4769c-sjb8p    Startup probe failed: Get "http://10.244.0.16:8080/health/started": dial tcp 10.244.0.16:8080: connect: connection refused
+39s         Normal    ScalingReplicaSet                   deployment/inventory-service              Scaled down replica set inventory-service-6c66dcf5b8 from 1 to 0
+38s         Normal    Killing                             pod/inventory-service-6c66dcf5b8-b4k9t    Stopping container inventory-service
+38s         Normal    SuccessfulDelete                    replicaset/inventory-service-6c66dcf5b8   Deleted pod: inventory-service-6c66dcf5b8-b4k9t
+chema@fedora:~/Documents/inventory-service$ kubectl rollout status deployment/inventory-service
+deployment "inventory-service" successfully rolled out
+chema@fedora:~/Documents/inventory-service$ 

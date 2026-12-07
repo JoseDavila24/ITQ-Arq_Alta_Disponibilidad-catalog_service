@@ -1,0 +1,39 @@
+chema@fedora:~/Documents/inventory-service$ kubectl create -f k8s/load-generator.yaml
+kubectl wait --for=condition=Ready pod/inventory-load-gen --timeout=90s
+kubectl logs -f inventory-load-gen
+pod/inventory-load-gen created
+pod/inventory-load-gen condition met
+Verificando el endpoint antes de generar carga...
+Connecting to inventory-service (10.96.169.228:80)
+{"service":"inventory-service","status":"UP","timestamp":1796648934097}
+Iniciando 20 procesos durante 180 segundos.
+  HTTP/1.1 200 OK
+  content-length: 71
+  connection: close
+  Content-Type: application/json
+  
+writing to stdout
+-                    100% |********************************|    71  0:00:00 ETA
+written to stdout
+Proceso 17: 2278 peticiones completadas.
+Proceso 2: 2317 peticiones completadas.
+Proceso 6: 2287 peticiones completadas.
+Proceso 13: 2262 peticiones completadas.
+Proceso 15: 2256 peticiones completadas.
+Proceso 16: 2286 peticiones completadas.
+Proceso 11: 2252 peticiones completadas.
+Proceso 7: 2260 peticiones completadas.
+Proceso 4: 2268 peticiones completadas.
+Proceso 8: 2289 peticiones completadas.
+Proceso 14: 2266 peticiones completadas.
+Proceso 5: 2256 peticiones completadas.
+Proceso 20: 2245 peticiones completadas.
+Proceso 3: 2287 peticiones completadas.
+Proceso 18: 2286 peticiones completadas.
+Proceso 10: 2232 peticiones completadas.
+Proceso 9: 2275 peticiones completadas.
+Proceso 1: 2271 peticiones completadas.
+Proceso 12: 2257 peticiones completadas.
+Proceso 19: 2226 peticiones completadas.
+Carga finalizada sin errores detectados.
+chema@fedora:~/Documents/inventory-service$ 

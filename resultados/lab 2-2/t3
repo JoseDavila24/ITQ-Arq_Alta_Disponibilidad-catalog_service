@@ -1,0 +1,47 @@
+chema@fedora:~/Documents/inventory-service/k8s$ kubectl delete pod load-gen --ignore-not-found=true --grace-period=0 --force
+kubectl run load-gen --image=busybox -- sh -c "while true; do TS=\$(date +%H:%M:%S); RESULT=\$(wget -q -O- http://inventory-service/v1/inventory 2>&1 || echo 'error'); echo \"[\$TS] \$RESULT\"; sleep 1; done"
+Warning: Immediate deletion does not wait for confirmation that the running resource has been terminated. The resource may continue to run on the cluster indefinitely.
+pod/load-gen created
+chema@fedora:~/Documents/inventory-service/k8s$ kubectl run load-gen --image=busybox -- sh -c "while true; do TS=\$(date +%H:%M:%S); RESULT=\$(wget -q -O- http://inventory-service/v1/inventory 2>&1 || echo 'error'); echo \"[\$TS] \$RESULT\"; sleep 1; done"
+Error from server (AlreadyExists): pods "load-gen" already exists
+chema@fedora:~/Documents/inventory-service/k8s$ kubectl delete pod load-gen --ignore-not-found=true --grace-period=0 --force
+kubectl run load-gen --image=busybox -- sh -c "while true; do TS=\$(date +%H:%M:%S); RESULT=\$(wget -q -O- http://inventory-service/v1/inventory 2>&1 || echo 'error'); echo \"[\$TS] \$RESULT\"; sleep 1; done"
+Warning: Immediate deletion does not wait for confirmation that the running resource has been terminated. The resource may continue to run on the cluster indefinitely.
+pod "load-gen" force deleted from default namespace
+pod/load-gen created
+chema@fedora:~/Documents/inventory-service/k8s$ POD_NAME=$(kubectl get pods -l app=inventory-service -o jsonpath='{.items[0].metadata.name}')
+kubectl exec -it $POD_NAME -- curl -s localhost:8080/v1/inventory
+kubectl rollout history deployment/inventory-service
+
+# Limpiar load-gen (y detener Terminal 1 y 2 con Ctrl+C)
+kubectl delete pod load-gen --ignore-not-found=true --grace-period=0 --force
+deployment.apps/inventory-service atus":"UP","timestamp":1796648142449,"version":"v1.1.0"}
+REVISION  CHANGE-CAUSE
+1         <none>
+2         <none>
+
+Warning: Immediate deletion does not wait for confirmation that the running resource has been terminated. The resource may continue to run on the cluster indefinitely.
+pod "load-gen" force deleted from default namespace
+chema@fedora:~/Documents/inventory-service/k8s$ kubectl rollout undo deployment/inventory-service
+kubectl rollout status deployment/inventory-service
+kubectl rollout history deployment/inventory-service
+kubectl get pods -l app=inventory-service
+Warning: resource deployments/inventory-service was previously managed with 'kubectl apply'. Rolling back will not update the kubectl.kubernetes.io/last-applied-configuration annotation, which may cause unexpected behavior on future 'kubectl apply' operations. Consider using 'kubectl apply' with your previous configuration file instead.
+deployment.apps/inventory-service rolled back
+Waiting for deployment "inventory-service" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "inventory-service" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "inventory-service" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "inventory-service" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "inventory-service" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "inventory-service" rollout to finish: 1 old replicas are pending termination...
+deployment "inventory-service" successfully rolled out
+deployment.apps/inventory-service 
+REVISION  CHANGE-CAUSE
+2         <none>
+3         <none>
+
+NAME                                 READY   STATUS        RESTARTS   AGE
+inventory-service-5656b4769c-crnhv   1/1     Running       0          22s
+inventory-service-5656b4769c-sjb8p   1/1     Running       0          11s
+inventory-service-6c66dcf5b8-b4k9t   1/1     Terminating   0          82s
+chema@fedora:~/Documents/inventory-service/k8s$ 

@@ -1,0 +1,245 @@
+chema@fedora:~/Documents/ITQ-Arqui-Desp-Alta-Disp$ export KIND_EXPERIMENTAL_PROVIDER=podman
+kind create cluster --name lab-k8s
+kubectl get nodes
+using podman due to KIND_EXPERIMENTAL_PROVIDER
+enabling experimental podman provider
+Creating cluster "lab-k8s" ...
+ ✓ Ensuring node image (kindest/node:v1.37.0) 🖼️ 
+ ✓ Preparing nodes 📦  
+ ✓ Writing configuration 📜 
+ ✓ Starting control-plane 🕹️ 
+ ✓ Installing CNI 🔌 
+ ✓ Installing StorageClass 💾 
+Set kubectl context to "kind-lab-k8s"
+You can now use your cluster with:
+
+kubectl cluster-info --context kind-lab-k8s
+
+Thanks for using kind! 😊
+NAME                    STATUS     ROLES           AGE   VERSION
+lab-k8s-control-plane   NotReady   control-plane   4s    v1.37.0
+chema@fedora:~/Documents/ITQ-Arqui-Desp-Alta-Disp$ kubectl cluster-info
+kubectl get nodes
+Kubernetes control plane is running at https://127.0.0.1:45623
+CoreDNS is running at https://127.0.0.1:45623/api/v1/namespaces/kube-system/services/kube-dns:dns/proxy
+
+To further debug and diagnose cluster problems, use 'kubectl cluster-info dump'.
+NAME                    STATUS   ROLES           AGE   VERSION
+lab-k8s-control-plane   Ready    control-plane   75s   v1.37.0
+chema@fedora:~/Documents/ITQ-Arqui-Desp-Alta-Disp$ kubectl get pods -n kube-system -o wide
+kubectl get componentstatuses
+NAME                                            READY   STATUS    RESTARTS   AGE   IP           NODE                    NOMINATED NODE   READINESS GATES
+coredns-559f6c778d-cb45d                        1/1     Running   0          84s   10.244.0.2   lab-k8s-control-plane   <none>           <none>
+coredns-559f6c778d-qs7lk                        1/1     Running   0          84s   10.244.0.3   lab-k8s-control-plane   <none>           <none>
+etcd-lab-k8s-control-plane                      1/1     Running   0          91s   10.89.0.2    lab-k8s-control-plane   <none>           <none>
+kindnet-7gl2x                                   1/1     Running   0          84s   10.89.0.2    lab-k8s-control-plane   <none>           <none>
+kube-apiserver-lab-k8s-control-plane            1/1     Running   0          91s   10.89.0.2    lab-k8s-control-plane   <none>           <none>
+kube-controller-manager-lab-k8s-control-plane   1/1     Running   0          91s   10.89.0.2    lab-k8s-control-plane   <none>           <none>
+kube-proxy-7hqc4                                1/1     Running   0          84s   10.89.0.2    lab-k8s-control-plane   <none>           <none>
+kube-scheduler-lab-k8s-control-plane            1/1     Running   0          91s   10.89.0.2    lab-k8s-control-plane   <none>           <none>
+Warning: v1 ComponentStatus is deprecated in v1.19+
+NAME                 STATUS    MESSAGE   ERROR
+scheduler            Healthy   ok        
+controller-manager   Healthy   ok        
+etcd-0               Healthy   ok        
+chema@fedora:~/Documents/ITQ-Arqui-Desp-Alta-Disp$ 
+chema@fedora:~/Documents/ITQ-Arqui-Desp-Alta-Disp$ cat << 'EOF' > demo-deployment.yaml
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: core-demo-quarkus
+  namespace: default
+  labels:
+    app: core-demo
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: core-demo
+  template:
+    metadata:
+      labels:
+        app: core-demo
+    spec:
+      containers:
+        - name: quarkus-app
+          image: 22140248/catalog-service:1.0.0
+          ports:
+            - containerPort: 8080
+              name: http
+          resources:
+            requests:
+              memory: "128Mi"
+              cpu: "100m"
+            limits:
+              memory: "256Mi"
+              cpu: "250m"
+EOF
+chema@fedora:~/Documents/ITQ-Arqui-Desp-Alta-Disp$ ls
+demo-deployment.yaml
+chema@fedora:~/Documents/ITQ-Arqui-Desp-Alta-Disp$ kubectl apply -f demo-deployment.yaml
+kubectl get events --sort-by='.metadata.creationTimestamp' -n default
+deployment.apps/core-demo-quarkus created
+LAST SEEN   TYPE      REASON                              OBJECT                                    MESSAGE
+2m15s       Warning   FailedNodeAllocatableEnforcement    node/lab-k8s-control-plane                Failed to update Node Allocatable Limits ["kubelet" "kubepods"]: openat2 /sys/fs/cgroup/kubelet.slice/kubelet-kubepods.slice/cpuset.cpus: no such file or directory
+2m15s       Normal    NodeHasSufficientPID                node/lab-k8s-control-plane                Node lab-k8s-control-plane status is now: NodeHasSufficientPID
+2m15s       Normal    NodeHasNoDiskPressure               node/lab-k8s-control-plane                Node lab-k8s-control-plane status is now: NodeHasNoDiskPressure
+2m15s       Warning   PossibleMemoryBackedVolumesOnDisk   node/lab-k8s-control-plane                The tmpfs noswap option is not supported. Memory-backed volumes (e.g. secrets, emptyDirs, etc.) might be swapped to disk and should no longer be considered secure.
+2m15s       Normal    Starting                            node/lab-k8s-control-plane                Starting kubelet.
+2m15s       Normal    NodeHasSufficientMemory             node/lab-k8s-control-plane                Node lab-k8s-control-plane status is now: NodeHasSufficientMemory
+2m2s        Warning   PossibleMemoryBackedVolumesOnDisk   node/lab-k8s-control-plane                The tmpfs noswap option is not supported. Memory-backed volumes (e.g. secrets, emptyDirs, etc.) might be swapped to disk and should no longer be considered secure.
+2m2s        Normal    Starting                            node/lab-k8s-control-plane                Starting kubelet.
+1s          Warning   FailedNodeAllocatableEnforcement    node/lab-k8s-control-plane                Failed to update Node Allocatable Limits ["kubelet" "kubepods"]: openat2 /sys/fs/cgroup/kubelet.slice/kubelet-kubepods.slice/cpuset.cpus: no such file or directory
+2m1s        Normal    NodeHasSufficientMemory             node/lab-k8s-control-plane                Node lab-k8s-control-plane status is now: NodeHasSufficientMemory
+2m1s        Normal    NodeHasNoDiskPressure               node/lab-k8s-control-plane                Node lab-k8s-control-plane status is now: NodeHasNoDiskPressure
+2m1s        Normal    NodeHasSufficientPID                node/lab-k8s-control-plane                Node lab-k8s-control-plane status is now: NodeHasSufficientPID
+116s        Normal    RegisteredNode                      node/lab-k8s-control-plane                Node lab-k8s-control-plane event: Registered Node lab-k8s-control-plane in Controller
+110s        Normal    Starting                            node/lab-k8s-control-plane                
+101s        Normal    NodeReady                           node/lab-k8s-control-plane                Node lab-k8s-control-plane status is now: NodeReady
+1s          Normal    Scheduled                           pod/core-demo-quarkus-5c4869cd8b-qfqf4    Successfully assigned default/core-demo-quarkus-5c4869cd8b-qfqf4 to lab-k8s-control-plane
+1s          Normal    ScalingReplicaSet                   deployment/core-demo-quarkus              Scaled up replica set core-demo-quarkus-5c4869cd8b from 0 to 2
+1s          Normal    SuccessfulCreate                    replicaset/core-demo-quarkus-5c4869cd8b   Created pod: core-demo-quarkus-5c4869cd8b-qfqf4
+1s          Normal    Scheduled                           pod/core-demo-quarkus-5c4869cd8b-22wxv    Successfully assigned default/core-demo-quarkus-5c4869cd8b-22wxv to lab-k8s-control-plane
+1s          Normal    SuccessfulCreate                    replicaset/core-demo-quarkus-5c4869cd8b   Created pod: core-demo-quarkus-5c4869cd8b-22wxv
+chema@fedora:~/Documents/ITQ-Arqui-Desp-Alta-Disp$ kubectl get pods -l app=core-demo -o custom-columns=NAME:.metadata.name,IP:.status.podIP,NODE:.spec.nodeName,STATUS:.status.phase
+
+POD_1_NAME=$(kubectl get pods -l app=core-demo -o jsonpath='{.items[0].metadata.name}')
+POD_1_IP=$(kubectl get pods -l app=core-demo -o jsonpath='{.items[0].status.podIP}')
+POD_2_NAME=$(kubectl get pods -l app=core-demo -o jsonpath='{.items[1].metadata.name}')
+POD_2_IP=$(kubectl get pods -l app=core-demo -o jsonpath='{.items[1].status.podIP}')
+
+echo "Pod 1: $POD_1_NAME con IP $POD_1_IP"
+echo "Pod 2: $POD_2_NAME con IP $POD_2_IP"
+NAME                                 IP           NODE                    STATUS
+core-demo-quarkus-5c4869cd8b-22wxv   10.244.0.5   lab-k8s-control-plane   Running
+core-demo-quarkus-5c4869cd8b-qfqf4   10.244.0.6   lab-k8s-control-plane   Running
+Pod 1: core-demo-quarkus-5c4869cd8b-22wxv con IP 10.244.0.5
+Pod 2: core-demo-quarkus-5c4869cd8b-qfqf4 con IP 10.244.0.6
+chema@fedora:~/Documents/ITQ-Arqui-Desp-Alta-Disp$ kubectl exec -it $POD_2_NAME -- curl -s http://$POD_1_IP:8080/health
+{
+    "status": "UP",
+    "checks": [
+        {
+            "name": "catalog-database-check",
+            "status": "UP"
+        }
+    ]
+}chema@fedora:~/Documents/ITQ-Arqui-Desp-Alta-Disp$kubectl get replicasets -l app=core-demoo
+kubectl describe replicaset $(kubectl get replicasets -l app=core-demo -o jsonpath='{.items[0].metadata.name}')
+kubectl get deployment,replicaset,pods -l app=core-demo
+NAME                           DESIRED   CURRENT   READY   AGE
+core-demo-quarkus-5c4869cd8b   2         2         2       48s
+Name:           core-demo-quarkus-5c4869cd8b
+Namespace:      default
+Selector:       app=core-demo,pod-template-hash=5c4869cd8b
+Labels:         app=core-demo
+                pod-template-hash=5c4869cd8b
+Annotations:    deployment.kubernetes.io/desired-replicas: 2
+                deployment.kubernetes.io/max-replicas: 3
+                deployment.kubernetes.io/revision: 1
+Controlled By:  Deployment/core-demo-quarkus
+Replicas:       2 current / 2 desired
+Pods Status:    2 Running / 0 Waiting / 0 Succeeded / 0 Failed
+Pod Template:
+  Labels:  app=core-demo
+           pod-template-hash=5c4869cd8b
+  Containers:
+   quarkus-app:
+    Image:      22140248/catalog-service:1.0.0
+    Port:       8080/TCP (http)
+    Host Port:  0/TCP (http)
+    Limits:
+      cpu:     250m
+      memory:  256Mi
+    Requests:
+      cpu:         100m
+      memory:      128Mi
+    Environment:   <none>
+    Mounts:        <none>
+  Volumes:         <none>
+  Node-Selectors:  <none>
+  Tolerations:     <none>
+Events:
+  Type    Reason            Age   From                   Message
+  ----    ------            ----  ----                   -------
+  Normal  SuccessfulCreate  48s   replicaset-controller  Created pod: core-demo-quarkus-5c4869cd8b-22wxv
+  Normal  SuccessfulCreate  48s   replicaset-controller  Created pod: core-demo-quarkus-5c4869cd8b-qfqf4
+NAME                                READY   UP-TO-DATE   AVAILABLE   AGE
+deployment.apps/core-demo-quarkus   2/2     2            2           48s
+
+NAME                                           DESIRED   CURRENT   READY   AGE
+replicaset.apps/core-demo-quarkus-5c4869cd8b   2         2         2       48s
+
+NAME                                     READY   STATUS    RESTARTS   AGE
+pod/core-demo-quarkus-5c4869cd8b-22wxv   1/1     Running   0          48s
+pod/core-demo-quarkus-5c4869cd8b-qfqf4   1/1     Running   0          48s
+chema@fedora:~/Documents/ITQ-Arqui-Desp-Alta-Disp$ kubectl get pods -n kube-system
+kubectl get componentstatuses
+NAME                                            READY   STATUS    RESTARTS   AGE
+coredns-559f6c778d-cb45d                        1/1     Running   0          2m54s
+coredns-559f6c778d-qs7lk                        1/1     Running   0          2m54s
+etcd-lab-k8s-control-plane                      1/1     Running   0          3m1s
+kindnet-7gl2x                                   1/1     Running   0          2m54s
+kube-apiserver-lab-k8s-control-plane            1/1     Running   0          3m1s
+kube-controller-manager-lab-k8s-control-plane   1/1     Running   0          3m1s
+kube-proxy-7hqc4                                1/1     Running   0          2m54s
+kube-scheduler-lab-k8s-control-plane            1/1     Running   0          3m1s
+Warning: v1 ComponentStatus is deprecated in v1.19+
+NAME                 STATUS    MESSAGE   ERROR
+controller-manager   Healthy   ok        
+scheduler            Healthy   ok        
+etcd-0               Healthy   ok        
+chema@fedora:~/Documents/ITQ-Arqui-Desp-Alta-Disp$ kubectl get events --sort-by='.metadata.creationTimestamp' -n default
+LAST SEEN   TYPE      REASON                              OBJECT                                    MESSAGE
+3m20s       Warning   PossibleMemoryBackedVolumesOnDisk   node/lab-k8s-control-plane                The tmpfs noswap option is not supported. Memory-backed volumes (e.g. secrets, emptyDirs, etc.) might be swapped to disk and should no longer be considered secure.
+3m20s       Warning   FailedNodeAllocatableEnforcement    node/lab-k8s-control-plane                Failed to update Node Allocatable Limits ["kubelet" "kubepods"]: openat2 /sys/fs/cgroup/kubelet.slice/kubelet-kubepods.slice/cpuset.cpus: no such file or directory
+3m20s       Normal    NodeHasSufficientPID                node/lab-k8s-control-plane                Node lab-k8s-control-plane status is now: NodeHasSufficientPID
+3m20s       Normal    NodeHasNoDiskPressure               node/lab-k8s-control-plane                Node lab-k8s-control-plane status is now: NodeHasNoDiskPressure
+3m20s       Normal    NodeHasSufficientMemory             node/lab-k8s-control-plane                Node lab-k8s-control-plane status is now: NodeHasSufficientMemory
+3m20s       Normal    Starting                            node/lab-k8s-control-plane                Starting kubelet.
+3m7s        Normal    Starting                            node/lab-k8s-control-plane                Starting kubelet.
+3m7s        Warning   PossibleMemoryBackedVolumesOnDisk   node/lab-k8s-control-plane                The tmpfs noswap option is not supported. Memory-backed volumes (e.g. secrets, emptyDirs, etc.) might be swapped to disk and should no longer be considered secure.
+6s          Warning   FailedNodeAllocatableEnforcement    node/lab-k8s-control-plane                Failed to update Node Allocatable Limits ["kubelet" "kubepods"]: openat2 /sys/fs/cgroup/kubelet.slice/kubelet-kubepods.slice/cpuset.cpus: no such file or directory
+3m6s        Normal    NodeHasNoDiskPressure               node/lab-k8s-control-plane                Node lab-k8s-control-plane status is now: NodeHasNoDiskPressure
+3m6s        Normal    NodeHasSufficientPID                node/lab-k8s-control-plane                Node lab-k8s-control-plane status is now: NodeHasSufficientPID
+3m6s        Normal    NodeHasSufficientMemory             node/lab-k8s-control-plane                Node lab-k8s-control-plane status is now: NodeHasSufficientMemory
+3m1s        Normal    RegisteredNode                      node/lab-k8s-control-plane                Node lab-k8s-control-plane event: Registered Node lab-k8s-control-plane in Controller
+2m55s       Normal    Starting                            node/lab-k8s-control-plane                
+2m46s       Normal    NodeReady                           node/lab-k8s-control-plane                Node lab-k8s-control-plane status is now: NodeReady
+66s         Normal    ScalingReplicaSet                   deployment/core-demo-quarkus              Scaled up replica set core-demo-quarkus-5c4869cd8b from 0 to 2
+66s         Normal    Scheduled                           pod/core-demo-quarkus-5c4869cd8b-qfqf4    Successfully assigned default/core-demo-quarkus-5c4869cd8b-qfqf4 to lab-k8s-control-plane
+66s         Normal    SuccessfulCreate                    replicaset/core-demo-quarkus-5c4869cd8b   Created pod: core-demo-quarkus-5c4869cd8b-qfqf4
+66s         Normal    SuccessfulCreate                    replicaset/core-demo-quarkus-5c4869cd8b   Created pod: core-demo-quarkus-5c4869cd8b-22wxv
+66s         Normal    Scheduled                           pod/core-demo-quarkus-5c4869cd8b-22wxv    Successfully assigned default/core-demo-quarkus-5c4869cd8b-22wxv to lab-k8s-control-plane
+65s         Normal    Pulling                             pod/core-demo-quarkus-5c4869cd8b-qfqf4    Pulling image "22140248/catalog-service:1.0.0"
+65s         Normal    Pulling                             pod/core-demo-quarkus-5c4869cd8b-22wxv    Pulling image "22140248/catalog-service:1.0.0"
+53s         Normal    Created                             pod/core-demo-quarkus-5c4869cd8b-qfqf4    Container created
+53s         Normal    Pulled                              pod/core-demo-quarkus-5c4869cd8b-22wxv    Successfully pulled image "22140248/catalog-service:1.0.0" in 11.639s (11.639s including waiting). Image size: 179242258 bytes.
+53s         Normal    Created                             pod/core-demo-quarkus-5c4869cd8b-22wxv    Container created
+53s         Normal    Started                             pod/core-demo-quarkus-5c4869cd8b-22wxv    Container started
+53s         Normal    Pulled                              pod/core-demo-quarkus-5c4869cd8b-qfqf4    Successfully pulled image "22140248/catalog-service:1.0.0" in 676ms (12.296s including waiting). Image size: 179242258 bytes.
+52s         Normal    Started                             pod/core-demo-quarkus-5c4869cd8b-qfqf4    Container started
+chema@fedora:~/Documents/ITQ-Arqui-Desp-Alta-Disp$ kubectl get pods -l app=core-demo -o custom-columns=NAME:.metadata.name,IP:.status.podIP
+kubectl exec -it $(kubectl get pods -l app=core-demo -o jsonpath='{.items[1].metadata.name}') -- curl -s http://$(kubectl get pods -l app=core-demo -o jsonpath='{.items[0].status.podIP}'):8080/health
+NAME                                 IP
+core-demo-quarkus-5c4869cd8b-22wxv   10.244.0.5
+core-demo-quarkus-5c4869cd8b-qfqf4   10.244.0.6
+{
+    "status": "UP",
+    "checks": [
+        {
+            "name": "catalog-database-check",
+            "status": "UP"
+        }
+    ]
+}chema@fedora:~/Documents/ITQ-Arqui-Desp-Alta-Disp$kubectl get deployment,replicaset,pods -l app=core-demoo
+NAME                                READY   UP-TO-DATE   AVAILABLE   AGE
+deployment.apps/core-demo-quarkus   2/2     2            2           81s
+
+NAME                                           DESIRED   CURRENT   READY   AGE
+replicaset.apps/core-demo-quarkus-5c4869cd8b   2         2         2       81s
+
+NAME                                     READY   STATUS    RESTARTS   AGE
+pod/core-demo-quarkus-5c4869cd8b-22wxv   1/1     Running   0          81s
+pod/core-demo-quarkus-5c4869cd8b-qfqf4   1/1     Running   0          81s
+chema@fedora:~/Documents/ITQ-Arqui-Desp-Alta-Disp$ 

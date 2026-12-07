@@ -1,0 +1,37 @@
+chema@fedora:~/Documents/inventory-service$ kubectl get pods -l app=inventory-service --watch
+NAME                                 READY   STATUS    RESTARTS   AGE
+inventory-service-6644f8b98f-hqv2s   1/1     Running   0          2m
+inventory-service-6644f8b98f-zrmst   1/1     Running   0          2m11s
+inventory-service-6644f8b98f-ntrfg   0/1     Pending   0          0s
+inventory-service-6644f8b98f-ntrfg   0/1     Pending   0          0s
+inventory-service-6644f8b98f-kws7m   0/1     Pending   0          0s
+inventory-service-6644f8b98f-ntrfg   0/1     ContainerCreating   0          0s
+inventory-service-6644f8b98f-kws7m   0/1     Pending             0          0s
+inventory-service-6644f8b98f-kws7m   0/1     ContainerCreating   0          0s
+inventory-service-6644f8b98f-ntrfg   0/1     ContainerCreating   0          1s
+inventory-service-6644f8b98f-kws7m   0/1     ContainerCreating   0          1s
+inventory-service-6644f8b98f-ntrfg   0/1     Running             0          2s
+inventory-service-6644f8b98f-kws7m   0/1     Running             0          2s
+inventory-service-6644f8b98f-ntrfg   0/1     Running             0          3s
+inventory-service-6644f8b98f-kws7m   0/1     Running             0          4s
+inventory-service-6644f8b98f-kws7m   0/1     Running             0          10s
+inventory-service-6644f8b98f-kws7m   1/1     Running             0          10s
+inventory-service-6644f8b98f-ntrfg   0/1     Running             0          10s
+inventory-service-6644f8b98f-ntrfg   1/1     Running             0          11s
+inventory-service-6644f8b98f-llj5x   0/1     Pending             0          0s
+inventory-service-6644f8b98f-llj5x   0/1     Pending             0          0s
+inventory-service-6644f8b98f-xkcxz   0/1     Pending             0          0s
+inventory-service-6644f8b98f-xkcxz   0/1     Pending             0          0s
+inventory-service-6644f8b98f-llj5x   0/1     ContainerCreating   0          0s
+inventory-service-6644f8b98f-xkcxz   0/1     ContainerCreating   0          0s
+inventory-service-6644f8b98f-llj5x   0/1     ContainerCreating   0          1s
+inventory-service-6644f8b98f-xkcxz   0/1     ContainerCreating   0          1s
+inventory-service-6644f8b98f-llj5x   0/1     Running             0          2s
+inventory-service-6644f8b98f-xkcxz   0/1     Running             0          3s
+inventory-service-6644f8b98f-llj5x   0/1     Running             0          3s
+inventory-service-6644f8b98f-xkcxz   0/1     Running             0          4s
+inventory-service-6644f8b98f-llj5x   0/1     Running             0          10s
+inventory-service-6644f8b98f-llj5x   1/1     Running             0          10s
+inventory-service-6644f8b98f-xkcxz   0/1     Running             0          11s
+inventory-service-6644f8b98f-xkcxz   1/1     Running             0          11s
+^Cchema@fedora:~/Documents/inventory-service$ 

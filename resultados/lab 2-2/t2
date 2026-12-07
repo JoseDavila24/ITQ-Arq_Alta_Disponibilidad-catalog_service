@@ -1,0 +1,18 @@
+chema@fedora:~/Documents/inventory-service/k8s$ kubectl get pods -l app=inventory-service --watch
+NAME                                 READY   STATUS    RESTARTS   AGE
+inventory-service-5656b4769c-6dvcf   1/1     Running   0          3m19s
+inventory-service-5656b4769c-mwgzb   1/1     Running   0          3m19s
+inventory-service-5656b4769c-6dvcf   1/1     Terminating   0          3m42s
+inventory-service-5656b4769c-p28t9   0/1     Pending       0          0s
+inventory-service-5656b4769c-6dvcf   1/1     Terminating   0          3m42s
+inventory-service-5656b4769c-p28t9   0/1     Pending       0          0s
+inventory-service-5656b4769c-p28t9   0/1     ContainerCreating   0          1s
+inventory-service-5656b4769c-p28t9   0/1     ContainerCreating   0          1s
+inventory-service-5656b4769c-6dvcf   0/1     Error               0          3m44s
+inventory-service-5656b4769c-p28t9   0/1     Running             0          2s
+inventory-service-5656b4769c-6dvcf   0/1     Error               0          3m44s
+inventory-service-5656b4769c-6dvcf   0/1     Error               0          3m44s
+inventory-service-5656b4769c-p28t9   0/1     Running             0          4s
+inventory-service-5656b4769c-p28t9   0/1     Running             0          11s
+inventory-service-5656b4769c-p28t9   1/1     Running             0          11s
+^Cchema@fedora:~/Documents/inventory-service/k8s$ 
